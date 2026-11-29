@@ -469,7 +469,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **What the machine is:** a **gigantic temple**. Inside stands a **monolith**, surrounded by pictures of the wars and statues, and almost every surface is covered in **runes** that boost the wardens' vibration.
 - It is **ancient rune-magic machinery**, not modern machinery: mechanisms driven by carved vibration patterns.
 - **Rune-crafters** work there constantly, carefully carving new runes to strengthen the temple's hold on the trap around Earth's solar system.
-- How exactly the machine and the chanting work together, and whether it can be found and disabled, are not set. [OPEN]
+- **How the temple and the chanting work together:** the temple is a **battery** for the trap. It constantly feeds its stored vibration into the barrier, so it has to be **recharged**. The wardens recharge it by mixing their channels in chant to make one specific vibration and pouring it into the temple.
+- **The runes magnify the chanters**, roughly **doubling** the energy each warden gives the temple.
+- Whether the temple can be found and disabled is not set. [OPEN]
 
 ### The wardens and the colony
 
@@ -770,7 +772,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
-- How exactly the trap temple and the chanting work together, and whether it can be found and disabled.
+- Whether the trap temple can be found and disabled.
 - Who or what is on Mars to be born into.
 - How the Vey calendar lines up with Earth's.
 
