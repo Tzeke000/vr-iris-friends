@@ -440,7 +440,8 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Homeworld: Test One**, the name the Great Tester gave it. Brutally hot and humid: hot desert and Amazon-style rainforest. **100°F (38°C) on a cold day.** It is not Earth. More of its lore is to come. [OPEN]
 - **Magic:** most Crepundians can use all ten roots, but **water (Creation + Life) comes hard to many of them**; a desert people leans toward fire, stone and decay. Sub-species specialise in particular roots and blends.
 - **Technology:** recording technology (videos, pictures) plus statues, texts, drawings and paintings (see the Warden Archive). Hyperspace travel. They built the Nibiru machine. They come to the Vey System with a massive space dreadnought.
-- Still to define: the major sub-species and their specialties (including the wardens' species), and more of their culture before and after the genocide. [OPEN]
+- **Turtle-folk** usually inherit the **Creation and Life channels** the trap's barrier needs, so the wardens on Nibiru are mostly turtle-folk.
+- Still to define: the other major sub-species and their specialties, and more of their culture before and after the genocide. [OPEN]
 
 ## Nibiru (the trap world)
 
@@ -458,7 +459,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ### The wardens and the colony
 
 - **Hunters on Nibiru have kept the trap running for generations.** The builders are long dead; their descendants inherited the duty.
-- Nibiru has **one main colony**, a city and a few towns: children, families, shops, cooks, activities and all the other civilian roles. People visit, and some move there to live. Some children are raised to become wardens; most of the population are not active wardens.
+- Nibiru has **one main colony**, a city and a few towns: children, families, shops, cooks, activities and all the other civilian roles. People visit, and some move there to live. Some children are raised to become wardens; most of the population are not active wardens. The wardens are mostly **turtle-folk**, the sub-species that usually inherits the Creation and Life channels the barrier needs.
 - The wardens keep the Aregones confined while the wider Hunters look for a way to eliminate them for good.
 
 ### The Warden Archive
@@ -751,7 +752,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - When the free Aregones learn of the trap, and when and how rescue attempts happen.
 
 **The Hunters, the war and the trap**
-- More about Test One; the Crepundian sub-species (including the wardens'); their culture before and after the genocide.
+- More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
 - Deicida's four channels; how he killed the Great Tester's core and echo.
 - The billion-year war's phases and turning points.
 - What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
