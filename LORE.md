@@ -347,7 +347,12 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 - **His four open channels** are the ones that let him kill an Aregone and its echo: **Destruction** to break the core, **Death** to unravel what's left, **Dark** to swallow the echo, and **Chaos** to scatter its pattern so it can't be reborn.
 - **Two more are half-open and broken:** **Stillness**, to pin a target in place, and **Life**, cruelly ironic for him to touch. He can use them, but they're hard to work and painful.
 - His body-transfer technique is related to how the later trap twists projection and reincarnation.
-- Exactly how he destroyed her core and then her echo is not yet designed. [OPEN]
+- **How he killed her:**
+  - At first he only knew the Great Tester through her **astral-projected body**. He killed that body, thinking it was really her, and found out it wasn't.
+  - That is how he learned what she truly was: an **Aregone**, a core. Her true self then **beat him into submission**.
+  - Defeated, he devised a plan, and went through a great deal to force open his **two broken half-channels** (Stillness and Life).
+  - Her pride helped him: she thought very highly of herself, yet for an Aregone she was still fairly **young**, her core not yet hardened like an ancient one. She underestimated him.
+  - Those half-channels are what finally let him kill her core, and then her echo. The exact method of the final kill is not set. [OPEN]
 - **So far he is the only one with a way to kill a core.** No other Hunter has a core-killing technique or weapon. He is busy fighting free Aregones and cares less about captives who can't escape. He also opened, for selected Hunters, the channels used to maintain the trap.
 - The Hunters know Aregones die in two stages: core destruction can leave an echo, and destroying that echo is final death.
 
@@ -755,7 +760,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The Hunters, the war and the trap**
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
-- How Deicida killed the Great Tester's core and echo.
+- The exact method of Deicida's final kill of the Great Tester's core and echo.
 - The billion-year war's phases and turning points.
 - What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
 - Who or what is on Mars to be born into.
