@@ -113,7 +113,11 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 
 ## Senses
 
-- A core's frequency senses can be **interfered with, overwhelmed or blinded**. The exact limits and ranges are not set. [OPEN]
+- A core's frequency senses can be **interfered with, overwhelmed or blinded**, but it takes a lot.
+- **Ordinary loud vibration barely registers.** Aregones have no ears to overload, and they live in frequency, so they're used to loud vibration over long distances. A blasting EDM festival is at most a little tickle. Only something enormous, like a gigantic, overwhelmingly loud being, could actually swamp them.
+- **Vibration dampeners:** someone eventually learns to make materials that vibration doesn't pass through, which can hide things from an Aregone's senses.
+- **Hunter techniques** can blind or interfere with them too.
+- How far their senses reach is not set. [OPEN]
 
 ## Reproduction: an Aregone child is built
 
@@ -721,7 +725,7 @@ All three are smaller than Caelith: large, medium and small.
 Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
-- Core senses: ranges, and how they can be blinded.
+- Core senses: how far they reach.
 - More named blends; the exact fire recipe; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
 - Do the free Aregones outside Earth's solar system know about the trap? Have there been rescue attempts?
