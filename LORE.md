@@ -372,6 +372,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - The trap (1) **keeps astral projection inside the solar system**: an Aregone projecting here is cut off from their true body/core and can't return; and (2) **makes Aregones forget**, "kinda like being drugged".
 - The Hunters also actively tried to erase their memories.
 - **Any Aregone entering the solar system meets the same fate.** The trap persists.
+- **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are. When they learn of it, and when and how the rescue attempts happen, is not set. [OPEN]
 - The machine **predates the dinosaurs**.
 - The original builders are **long dead**. Generation after generation of Hunter **wardens** inherited the job of maintaining it (see *Nibiru*).
 
@@ -728,7 +729,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - Core senses: how far they reach.
 - More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
-- Do the free Aregones outside Earth's solar system know about the trap? Have there been rescue attempts?
+- When the free Aregones learn of the trap, and when and how rescue attempts happen.
 - What happens to ordinary souls after death.
 
 **The Hunters, the war and the trap**
