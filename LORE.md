@@ -146,18 +146,21 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 
 Vibration is learned like an instrument: you must hear before you can play, and play simple pieces before complex ones. How strong the core is decides how high anyone climbs.
 
-- **Tier 1 — Sense:** perceive frequencies; read the vibration of objects, people, emotions, the environment. Perception only, no output. Where the young start.
-- **Tier 2 — Influence:** nudge existing vibrations: soothe, agitate, push, dampen.
-- **Tier 3 — Manipulate:** move and reshape matter and energy directly: shatter, shield, levitate, heal. This includes **cancelling or countering** another's vibration, the noise-cancelling-headphones principle.
-- **Tier 4 — Arrange:** the atomic level. Literally rearrange atoms, transmute, restructure matter. Rare, costly, the mark of a trained or ancient core.
-- **Tier 5 — Create:** build matter and energy out of raw frequency (for example, making physical bodies). The ceiling and the most expensive feat, the kind that sends an Aregone into years or decades of sleep.
+There are **ten tiers**, matching the ten roots: five stages, each with a lower and an upper tier.
+
+- **Tiers 1–2 — Sense:** perceive frequencies. Tier 1 is faint perception, where the young start; Tier 2 is clearly reading the vibration of objects, people, emotions and the environment. Perception only, no output.
+- **Tiers 3–4 — Influence:** Tier 3 nudges existing vibrations (soothe, agitate, push, dampen); Tier 4 commands them, such as calming a crowd or stirring a storm.
+- **Tiers 5–6 — Manipulate:** move and reshape matter and energy directly: shatter, shield, levitate, heal. Tier 6 does this at scale, including **cancelling or countering** another's vibration, the noise-cancelling-headphones principle.
+- **Tiers 7–8 — Arrange:** the atomic level. Tier 7 is simple transmutation; Tier 8 fully rearranges and restructures matter. Rare, costly, the mark of a trained or ancient core.
+- **Tiers 9–10 — Create:** build matter and energy out of raw frequency. Tier 9 makes small creations; Tier 10 makes whole physical bodies and worlds. The ceiling and the most expensive feat, the kind that sends an Aregone into years or decades of sleep.
 
 ### The caps
 
-- **Mortal mages usually reach Tier 2–3**; rare prodigies brush higher. That is usual achievement, not a proven absolute ceiling. A long life allows deeper understanding, but long life alone is not enough.
+- **Ordinary mortal mages reach Tiers 2–4.**
+- **Super-powerful mortals reach Tiers 4–6.** To any human, a mortal at that level would already be a god. That is usual achievement, not a proven absolute ceiling. A long life allows deeper understanding, but long life alone is not enough.
+- **There is no hard wall at Arrange.** A mortal reaching Tiers 7–8 is extremely rare, but possible.
+- **Aregones** live in the upper tiers; ancient, forged cores reach Tiers 8–10.
 - This gap is why Aregones are gods to mortals: the same force, vastly different mastery.
-- **Aregones** live in the upper tiers; ancient, forged cores reach Tier 4–5.
-- **There is no hard wall at Tier 4.** A mortal reaching Tier 4 is extremely rare, but possible.
 
 ## The Power Wheel (the magic system)
 
@@ -200,7 +203,7 @@ Mortals name common, stable recipes the way we say "orange" instead of "red + ye
 ### Rules of the system
 
 - Not arbitrary: every blend is a specific **frequency**. A fireball is the frequency signature of its roots at a set ratio.
-- **Counter-casting:** knowing a blend's frequency lets you cancel or unmake it with the counter-frequency (Tier 3, the noise-cancelling principle).
+- **Counter-casting:** knowing a blend's frequency lets you cancel or unmake it with the counter-frequency (Tiers 5–6, the noise-cancelling principle).
 - **Mastery = precision of ratio.**
 - **The ten roots are fixed. There is no eleventh root.** Ten explains everything; everything else is a named blend.
 
