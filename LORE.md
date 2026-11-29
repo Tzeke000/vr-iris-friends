@@ -254,7 +254,8 @@ Two calendars are in use: deep cosmic time (years after the Big Bang, "ABB", and
 
 ## Before #191 — the experiments
 
-- The Aregones' experiments in their home universe were a search for **endless energy**. What each of the earlier attempts produced, and whether they all made universes, is not set. [OPEN]
+- The Aregones' experiments in their home universe were a search for **endless energy**.
+- **Experiments #1–#190 all failed**, in every way from small to catastrophic: energy flowing the wrong way, failed transfers, and sometimes the deaths of Aregones running them. None of them made a universe. #191 was the first to "work", and it pulled its scientists in.
 
 ## Era 0 — The Arrival ("The Successful Failure")
 
@@ -716,7 +717,6 @@ All three are smaller than Caelith: large, medium and small.
 Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
-- What Experiments #1–#190 each produced.
 - Real names for the groupings, especially the Destroyers.
 - The exact power-tier walls for mortals and Aregones.
 - Core senses: ranges, and how they can be blinded.
