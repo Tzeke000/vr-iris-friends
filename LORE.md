@@ -227,7 +227,7 @@ These are loose **tendencies** among the Aregones, not formal organisations: pos
 - **The Would-Be Gods:** see an empty cosmos as a godlike opportunity. Veyron, maker of the Vey System, is one.
 - **The Parents:** made children in this universe. The protagonist descends from this line.
 - **The Destroyers:** believe **destroying this universe could send them home**. A major throughline.
-- These are working labels; the Destroyers especially still deserve a real name. [OPEN]
+- These are only descriptive labels, not names. The Aregones never formed clans; each one simply gravitated toward one of these paths.
 
 ## Throughline 1 — The Destroyers
 
@@ -717,7 +717,6 @@ All three are smaller than Caelith: large, medium and small.
 Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
-- Real names for the groupings, especially the Destroyers.
 - The exact power-tier walls for mortals and Aregones.
 - Core senses: ranges, and how they can be blinded.
 - More named blends; the exact fire recipe; where wind, lightning and web sit on the Wheel; which recipes each people uses.
