@@ -2,12 +2,16 @@
 
 **⬇ Download: [LUMEN-Setup.exe — latest release](https://github.com/Tzeke000/vr-iris-friends/releases/latest)** (on the repo page it's under **Releases** on the right side; on a phone, scroll down past the files).
 
+The Setup is small (about 30 MB): it installs the **#191 Client**, the hub that downloads LUMEN for you, keeps it updated, shows the patch notes and which friends are online. You start LUMEN from the hub.
+
+📖 **The story:** [LORE.md](LORE.md) — the canon of the Experiment #191 universe that LUMEN lives in.
+
 LUMEN is a small, private, social VR world built in Godot 4.7. You and a few friends meet in a temple and a city, with
 physics you can grab and throw, voice chat, custom avatars and Iris (an AI who lives there). It runs on Windows PCs with a
 PC-VR headset. There's also a desktop (mouse and keyboard) mode for PCs without one.
 
 You can only get in **by invitation**. The game server sits behind a private network, so you need two things:
-`LUMEN-Setup.exe` from this release, and **your own invite file** (`yourname.irisinvite`), which Zeke sends you privately.
+`LUMEN-Setup.exe` (the hub Setup) from the latest release, and **your own invite file** (`yourname.irisinvite`), which Zeke sends you privately.
 
 ---
 
@@ -32,13 +36,20 @@ You can only get in **by invitation**. The game server sits behind a private net
    `LUMEN - send this code to Zeke.txt`.
    - The code is safe to send anywhere (Discord, text). It's only the *public* half of your key; the secret half never
      leaves your PC.
-   - Until Zeke has added it, the game says **"waiting for Zeke to approve your key"** and keeps retrying on its own. You
-     can look around offline in the meantime.
-5. **Finish → Start LUMEN.** The first start asks your name, avatar, height and comfort options (turning, movement) and
-   shows the controller layout. Then it joins the temple.
+   - Until Zeke has added it, the hub says **"Waiting for Zeke to approve your key — the download starts by itself"** and
+     keeps retrying on its own (every 15 seconds).
+5. **Finish → the #191 Client opens.** As soon as your key is approved it **downloads LUMEN** (about 1.6 GB, with a progress
+   bar; if the connection drops it picks up where it stopped). Press **Play** (or "Play when downloaded") and it installs
+   and starts LUMEN.
+6. **First start of LUMEN** asks your name, avatar, height and comfort options (turning, movement) and shows the
+   controller layout. Then it joins the temple.
 
-Everything installs for **your Windows user only**, in `%LOCALAPPDATA%\Programs\LUMEN`. You get a desktop shortcut and
-Start-menu entries: the game, desktop mode, your avatars folder and Uninstall. To uninstall, use *Settings ▸ Apps* or the
+**Updates:** you don't download new versions yourself. The #191 Client checks for updates, downloads them in the
+background and tells you when one is ready. If you're in the game it asks *Relaunch now / Later*. Already installed with
+an older (big) Setup? Run the new `LUMEN-Setup.exe` once to get the #191 Client shortcut; your game stays as it is.
+
+Everything installs for **your Windows user only**, in `%LOCALAPPDATA%\Programs\LUMEN`. You get a **#191 Client** desktop
+shortcut and Start-menu entries: the #191 Client, the game, desktop mode, your avatars folder and Uninstall. To uninstall, use *Settings ▸ Apps* or the
 Start-menu entry.
 
 ### Before you put the headset on
