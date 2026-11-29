@@ -89,6 +89,14 @@ then start LUMEN again.
   - The loading screen is up after **9 s** and the world is ready after **27–28 s**.
   - Desktop mode then holds **~185 fps** at the spawn, with **~6 ms** of game logic and **~3 ms** of physics per frame.
   - In VR this PC runs the **high** preset at **90 Hz**. That comes from Zeke's daily play, not from this automated test.
+- **Zeke's laptop:** AMD Ryzen 7 260 (8 cores / 16 threads), 32 GB RAM, NVIDIA **RTX 5060 Laptop GPU** (plus the CPU's
+  Radeon 780M integrated graphics). The hub Setup installs and connects on it; its performance numbers come in after its
+  first session (the opt-in report below).
+- **A friend's PC** (from an opt-in performance report): RTX 3080, 32 GB RAM, Windows 11, desktop mode, **~118–120 fps**
+  average (77–97 fps 1 % low), ultra preset picked automatically.
+- **Laptops with two graphics chips** (like an RTX + Radeon/Intel integrated): make sure LUMEN and the #191 Client use the
+  NVIDIA/AMD card — *Windows Settings ▸ System ▸ Display ▸ Graphics* ▸ add `LUMEN.exe` ▸ **High performance** — or it may
+  run on the weaker integrated chip.
 - **Estimated, not measured:** everything else in the minimum and recommended columns. We have no GTX 1060, AMD or Intel
   card to test on. The estimates come from the published minimums of comparable PC-VR games and runtimes (table below),
   scaled to how heavy LUMEN is on the RTX 3060.
