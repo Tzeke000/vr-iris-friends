@@ -343,7 +343,9 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 - One particular Hunter did it. He began life with **zero open resonance channels**, an overlooked genetic mutation.
 - In secret, under the Great Tester's nose, he developed a way to **move his soul from body to body**. He didn't wait for natural death: sometimes he made or modified a new body to gain access to more roots.
 - He has lived more than **3,000 years** through successive bodies and developed about **four of the ten channels**. Gaining the fourth around his 3,278th year is a provisional milestone. [DRAFT]
-- His name is **DEICIDA** (Latin, "god-killer"). Which four channels he holds is not chosen yet. [OPEN]
+- His name is **DEICIDA** (Latin, "god-killer").
+- **His four open channels** are the ones that let him kill an Aregone and its echo: **Destruction** to break the core, **Death** to unravel what's left, **Dark** to swallow the echo, and **Chaos** to scatter its pattern so it can't be reborn.
+- **Two more are half-open and broken:** **Stillness**, to pin a target in place, and **Life**, cruelly ironic for him to touch. He can use them, but they're hard to work and painful.
 - His body-transfer technique is related to how the later trap twists projection and reincarnation.
 - Exactly how he destroyed her core and then her echo is not yet designed. [OPEN]
 - **So far he is the only one with a way to kill a core.** No other Hunter has a core-killing technique or weapon. He is busy fighting free Aregones and cares less about captives who can't escape. He also opened, for selected Hunters, the channels used to maintain the trap.
@@ -753,7 +755,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The Hunters, the war and the trap**
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
-- Deicida's four channels; how he killed the Great Tester's core and echo.
+- How Deicida killed the Great Tester's core and echo.
 - The billion-year war's phases and turning points.
 - What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
 - Who or what is on Mars to be born into.
