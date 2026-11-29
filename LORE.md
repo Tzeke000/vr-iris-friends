@@ -157,7 +157,7 @@ Vibration is learned like an instrument: you must hear before you can play, and 
 - **Mortal mages usually reach Tier 2–3**; rare prodigies brush higher. That is usual achievement, not a proven absolute ceiling. A long life allows deeper understanding, but long life alone is not enough.
 - This gap is why Aregones are gods to mortals: the same force, vastly different mastery.
 - **Aregones** live in the upper tiers; ancient, forged cores reach Tier 4–5.
-- The exact walls between mortals and Aregones are still to be set. [OPEN]
+- **There is no hard wall at Tier 4.** A mortal reaching Tier 4 is extremely rare, but possible.
 
 ## The Power Wheel (the magic system)
 
@@ -717,7 +717,6 @@ All three are smaller than Caelith: large, medium and small.
 Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
-- The exact power-tier walls for mortals and Aregones.
 - Core senses: ranges, and how they can be blinded.
 - More named blends; the exact fire recipe; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
