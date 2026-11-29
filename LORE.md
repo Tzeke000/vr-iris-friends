@@ -33,7 +33,7 @@
 - It was **discovered, not invented**. It was always there, like physics, and anyone could rediscover it.
 - It has a **cost**. Using it is like using muscles or energy: it depletes you, and overuse exhausts you.
 - It can be used for evil. There is no moral safety rail built into the power itself.
-- Raw frequency/vibration itself may be the Aregones' own domain, the "true" power that the six roots of the Power Wheel are expressions of: Aregones work the substrate, mortals work the blends. [DRAFT]
+- Raw frequency/vibration itself may be the Aregones' own domain, the "true" power that the ten roots of the Power Wheel are expressions of: Aregones work the substrate, mortals work the blends. [DRAFT]
 
 ## Dimensions
 
@@ -133,7 +133,7 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 
 ## Resonance channels
 
-- A being's access to each of the six roots runs through a **resonance channel**.
+- A being's access to each of the ten roots runs through a **resonance channel**.
 - An open or heightened channel gives access or sensitivity to that root. Real capability still needs understanding and practice.
 - Other channels can potentially be developed over time.
 - Peoples mix, and mixed heritage brings mixed channels.
@@ -161,13 +161,15 @@ Vibration is learned like an instrument: you must hear before you can play, and 
 
 ## The Power Wheel (the magic system)
 
-Everything is frequency. The "elements" mortals name are blends of **six root frequencies** in different **ratios**. Six roots give infinite effects, the way every colour is three primaries in ratio or every chord is frequencies layered in proportion. A master mage is a composer or painter of frequency; a novice manages only crude, lopsided mixes.
+Everything is frequency. The "elements" mortals name are blends of **ten root frequencies** in different **ratios**. Ten roots give infinite effects, the way every colour is three primaries in ratio or every chord is frequencies layered in proportion. A master mage is a composer or painter of frequency; a novice manages only crude, lopsided mixes.
 
-### The six roots: three opposing pairs
+### The ten roots: five opposing pairs
 
 - **Creation ↔ Destruction**
 - **Life ↔ Death**
 - **Light ↔ Dark**
+- **Motion ↔ Stillness:** the vibration itself and its absence. Flow, speed and force against rest, inertia and holding firm.
+- **Order ↔ Chaos:** whether a vibration holds a pattern or breaks apart. Structure and precision against randomness and turbulence.
 
 Opposites sit across from each other. Neighbours blend easily; opposites fight and can cancel each other (see counter-casting).
 
@@ -176,7 +178,7 @@ Opposites sit across from each other. Neighbours blend easily; opposites fight a
 - **Which** roots you layer (the ingredients).
 - The **ratio** between them. Ratios split infinitely (1/3, 1/100, 1/10,000…), so a tiny shift makes a whole new effect.
 - **Ratio example:** 1/3 Death + 2/3 Destruction gives **fire**; push further toward Destruction and you get an **explosion**; push toward Death and you get something colder, decaying, smothering.
-- **Layering example ("magic chemistry"):** Creation + Light gives **earth**; Creation + Life gives **water**; earth + water gives **mud**; add Life to purify it and you get **clean, healing water**. Effects are built step by step, on purpose, like mixing reagents rather than casting a fixed spell.
+- **Layering example ("magic chemistry"):** Creation + Stillness gives **earth**; Creation + Life gives **water**; earth + water gives **mud**; add Life to purify it and you get **clean, healing water**. Effects are built step by step, on purpose, like mixing reagents rather than casting a fixed spell.
 
 ### Named blends (cultural names, not new roots)
 
@@ -184,18 +186,23 @@ Mortals name common, stable recipes the way we say "orange" instead of "red + ye
 
 - **Fire:** about 2/3 Destruction + 1/3 Death; push Destruction for an explosion. (Another reading, Dark + Destruction, has also come up; the exact recipe is still to be confirmed.) [OPEN]
 - **Water:** Creation + Life. Hard for heat-adapted peoples.
-- **Earth / stone:** Creation + Light. Can lean Creation (build) or Destruction (break).
-- **Mud:** earth + water (Creation + Light + Creation + Life).
+- **Earth / stone:** Creation + Stillness: matter made to hold still and keep its shape. Can lean Creation (build) or Destruction (break).
+- **Mud:** earth + water (Creation + Stillness + Creation + Life).
 - **Healing:** Life, often plus Creation. Purify, mend, restore.
 - **Decay / rot:** Death plus a little Destruction. The slow opposite of fire.
-- More blends are to come, including where wind, lightning and web/climb powers sit on the Wheel. [OPEN]
+- **Wind:** Motion with a little Creation. [DRAFT]
+- **Storm:** Motion + Destruction. [DRAFT]
+- **Lightning:** Motion + Chaos + Destruction. [DRAFT]
+- **Ice:** water + Stillness. [DRAFT]
+- **Web / climb:** Creation + Order: patterned, gripping structure. [DRAFT]
+- More blends are to come, and the drafts above still need confirming. [OPEN]
 
 ### Rules of the system
 
 - Not arbitrary: every blend is a specific **frequency**. A fireball is the frequency signature of its roots at a set ratio.
 - **Counter-casting:** knowing a blend's frequency lets you cancel or unmake it with the counter-frequency (Tier 3, the noise-cancelling principle).
 - **Mastery = precision of ratio.**
-- **The six roots are fixed. There is no seventh root.** Six explains everything; everything else is a named blend.
+- **The ten roots are fixed. There is no eleventh root.** Ten explains everything; everything else is a named blend.
 
 ---
 
@@ -283,7 +290,7 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 ### The worship (~1 billion years)
 
 - They treated her as their god; she was kind and generous at first.
-- She taught them vibration as magic. The species has elemental affinities: **dark, light, destruction, creation, death, life**.
+- She taught them vibration as magic. The species has elemental affinities: **dark, light, destruction, creation, death, life, motion, stillness, order, chaos**.
 - Endless praise over an immense span bred **arrogance**.
 - Before her teaching, the Crepundia saw death as a release and a celebration. After it, they came to believe ordinary death means **destruction**. (What truly happens to ordinary souls is not decided.) [OPEN]
 
@@ -307,7 +314,7 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 - The Hunters killed the Great Tester. Hers was the **first Aregone death** in history.
 - One particular Hunter did it. He began life with **zero open resonance channels**, an overlooked genetic mutation.
 - In secret, under the Great Tester's nose, he developed a way to **move his soul from body to body**. He didn't wait for natural death: sometimes he made or modified a new body to gain access to more roots.
-- He has lived more than **3,000 years** through successive bodies and developed about **four of the six channels**. Gaining the fourth around his 3,278th year is a provisional milestone. [DRAFT]
+- He has lived more than **3,000 years** through successive bodies and developed about **four of the ten channels**. Gaining the fourth around his 3,278th year is a provisional milestone. [DRAFT]
 - His name is **DEICIDA** (Latin, "god-killer"). Which four channels he holds is not chosen yet. [OPEN]
 - His body-transfer technique is related to how the later trap twists projection and reincarnation.
 - Exactly how he destroyed her core and then her echo is not yet designed. [OPEN]
@@ -402,7 +409,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - Singular: **a Crepundian**. The people whose betrayal by the Great Tester created the Hunters.
 - **Build and biology:** bipedal humanoid **reptiles**, a broad species with many sub-species: snake-folk, lizard-folk, turtle-folk and more. Adapted to heat and humidity to an extreme degree.
 - **Homeworld: Test One**, the name the Great Tester gave it. Brutally hot and humid: hot desert and Amazon-style rainforest. **100°F (38°C) on a cold day.** It is not Earth. More of its lore is to come. [OPEN]
-- **Magic:** most Crepundians can use all six roots, but **water (Creation + Life) comes hard to many of them**; a desert people leans toward fire, stone and decay. Sub-species specialise in particular roots and blends.
+- **Magic:** most Crepundians can use all ten roots, but **water (Creation + Life) comes hard to many of them**; a desert people leans toward fire, stone and decay. Sub-species specialise in particular roots and blends.
 - **Technology:** recording technology (videos, pictures) plus statues, texts, drawings and paintings (see the Warden Archive). Hyperspace travel. They built the Nibiru machine. They come to the Vey System with a massive space dreadnought.
 - Still to define: the major sub-species and their specialties (including the wardens' species), and more of their culture before and after the genocide. [OPEN]
 
