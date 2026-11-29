@@ -159,6 +159,7 @@ There are **ten tiers**, matching the ten roots: five stages, each with a lower 
 - **Ordinary mortal mages reach Tiers 2–4.**
 - **Super-powerful mortals reach Tiers 4–6.** To any human, a mortal at that level would already be a god. That is usual achievement, not a proven absolute ceiling. A long life allows deeper understanding, but long life alone is not enough.
 - **There is no hard wall at Arrange.** A mortal reaching Tiers 7–8 is extremely rare, but possible.
+- **A mortal can reach Create (Tiers 9–10), but only by going beyond the body.** At that level they no longer really have a physical form, so they must first find a way past their own physical limits.
 - **Aregones** live in the upper tiers; ancient, forged cores reach Tiers 8–10.
 - This gap is why Aregones are gods to mortals: the same force, vastly different mastery.
 
