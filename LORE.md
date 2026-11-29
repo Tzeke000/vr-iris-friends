@@ -227,7 +227,7 @@ These are loose **tendencies** among the Aregones, not formal organisations: pos
 - **The Would-Be Gods:** see an empty cosmos as a godlike opportunity. Veyron, maker of the Vey System, is one.
 - **The Parents:** made children in this universe. The protagonist descends from this line.
 - **The Destroyers:** believe **destroying this universe could send them home**. A major throughline.
-- These are only descriptive labels, not names. The Aregones never formed clans; each one simply gravitated toward one of these paths.
+- These are only descriptive labels, not names. The Aregones never formed clans; each one simply gravitated toward one of these paths. At heart they are all still just scientists.
 
 ## Throughline 1 — The Destroyers
 
