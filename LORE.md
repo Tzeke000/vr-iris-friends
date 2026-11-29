@@ -340,7 +340,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 20,019 — The Lumen War:** a war over who would rule the city of Lumen. **Greg Arkwright**, then an independent tinkerer, **supplied the weapons** to John Voss's side, "and that's the reason why they won". Lasted **1.5 years**. The winner was **John Voss**, founder of **House Voss**.
 - **About CY 20,020, six months after the war was won:** Greg Arkwright formally **founds Aurelion**.
 - **CY 20,988:** **Abel Voss** is born.
-- **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five generations on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
+- **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five rulers on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
 - **CY 21,184:** Lord Abel retires, aged 196, after 11 more years of rule.
 - **CY 21,189:** Abel dies, aged 201, five years into his retirement.
 - **About CY 22,500** (about 1,500 years after the present): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships. Exact year not set. [OPEN]
@@ -560,7 +560,7 @@ All three are smaller than Caelith: large, medium and small.
 
 - **House Voss** has ruled Lumen since the Lumen War (CY 20,019).
 - **John Voss:** the founder, who won the Lumen War.
-- **Lord Abel Voss:** today's ruler, about five generations on. Born CY 20,988; aged 185 when the sandbox begins.
+- **Lord Abel Voss:** today's ruler, about five rulers on (each reigns a long time). Born CY 20,988; aged 185 when the sandbox begins.
 - **Title: Lord of Lumen.** Abel is addressed as **Lord Voss**, **Lord Abel** or **Lord Abel Voss**. (Lumen is not an independent country; it is part of Solvane.)
 - The rulers between John and Abel, and Abel's successor, are not named. [OPEN]
 - **John Voss and Greg Arkwright** were **not** childhood friends. They **knew of each other** (they came from the same village) and **used each other**: John Voss bought Greg Arkwright's weapons. A business alliance that **grew into friendship** as they got older.
