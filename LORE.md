@@ -359,7 +359,12 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 ## The Hunter–Aregone war (billions of years)
 
 - The Hunters and the Aregones fight a war that rages for billions of years.
-- Its phases, turning points and dates are not yet written. [OPEN]
+- **Its phases:**
+  1. **The early war:** the Hunters' first campaign against the Aregones, after the Great Tester's betrayal.
+  2. **Deicida's kills:** with the only known way to kill a core, his kills spread fear among the Aregones.
+  3. **The cold wars:** a **couple of long cold wars** in between, when both sides hide from each other across the vast universe and rebuild.
+  4. **The trap:** the Hunters build the machine on Nibiru and trap Aregones in Earth's solar system.
+- Exact dates, and where the cold wars fall between the other phases, are not set. [OPEN]
 
 ## The Vey System (Veyron's creation) — its own calendar
 
@@ -761,7 +766,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 **The Hunters, the war and the trap**
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
-- The billion-year war's phases and turning points.
+- Exact dates of the war's phases, and where the cold wars fall.
 - What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
 - Who or what is on Mars to be born into.
 - How the Vey calendar lines up with Earth's.
