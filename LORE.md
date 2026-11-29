@@ -179,20 +179,32 @@ Everything is frequency. The "elements" mortals name are blends of **ten root fr
 - **Motion ↔ Stillness:** the vibration itself and its absence. Flow, speed and force against rest, inertia and holding firm.
 - **Order ↔ Chaos:** whether a vibration holds a pattern or breaks apart. Structure and precision against randomness and turbulence.
 
+### What each root adds
+
+Every root adds one **physical property**, so any element can be worked out by asking which properties it has:
+
+- **Creation** adds matter; **Destruction** breaks bonds and releases energy.
+- **Life** brings growth and living things; **Death** brings decay, entropy and cooling.
+- **Light** is radiant energy and glow; **Dark** absorbs and hides.
+- **Motion** is movement and heat (heat is molecules vibrating faster); **Stillness** is rest, solidity and cold.
+- **Order** gives structure, like crystals and patterns; **Chaos** gives turbulence and randomness.
+
+So solids lean Stillness + Order, gases lean Motion + Chaos, and ice is water + Stillness + Order.
+
 Opposites sit across from each other. Neighbours blend easily; opposites fight and can cancel each other (see counter-casting).
 
 ### The two levers
 
 - **Which** roots you layer (the ingredients).
 - The **ratio** between them, written in **tenths**: every recipe adds up to **10 parts**. Any root can go in as a tiny bit (1 part) or a lot (9 parts). Tenths are the standard way recipes are written; masters can split finer, and a tiny shift makes a whole new effect.
-- **Ratio example:** 5 Destruction + 4 Motion + 1 Light gives **fire**; push Destruction and Motion harder and you get an **explosion**; lean toward Light and you get a hot, bright, steady flame like a torch.
+- **Ratio example:** 4 Destruction + 3 Motion + 2 Light + 1 Chaos gives **fire**; add Destruction and Chaos and you get an **explosion**; swap the Chaos for Order and you get a steady torch flame.
 - **Layering example ("magic chemistry"):** Creation + Stillness gives **earth**; Creation + Life gives **water**; earth + water gives **mud**; add Life to purify it and you get **clean, healing water**. Effects are built step by step, on purpose, like mixing reagents rather than casting a fixed spell.
 
 ### Named blends (cultural names, not new roots)
 
 Mortals name common, stable recipes the way we say "orange" instead of "red + yellow". Different peoples, traditions and planets name and favour different blends, which is why specialisation exists.
 
-- **Fire:** 5 Destruction + 4 Motion + 1 Light. Destruction consumes, Motion makes it restless and spreading, Light gives the glow and heat. The Light is what sets fire apart from storm. Push Destruction and Motion for an explosion.
+- **Fire:** 4 Destruction + 3 Motion + 2 Light + 1 Chaos. Burning breaks bonds, heat is fast motion, flames glow, and they're turbulent. The Light is what sets fire apart from storm. Swap the Chaos for Order for a steady torch flame; add Destruction and Chaos for an explosion.
 - **Water:** Creation + Life. Hard for heat-adapted peoples.
 - **Earth / stone:** Creation + Stillness: matter made to hold still and keep its shape. Can lean Creation (build) or Destruction (break).
 - **Mud:** earth + water (Creation + Stillness + Creation + Life).
@@ -201,7 +213,7 @@ Mortals name common, stable recipes the way we say "orange" instead of "red + ye
 - **Wind:** Motion with a little Creation. [DRAFT]
 - **Storm:** Motion + Destruction. [DRAFT]
 - **Lightning:** Motion + Chaos + Destruction. [DRAFT]
-- **Ice:** water + Stillness. [DRAFT]
+- **Ice:** water + Stillness + Order. [DRAFT]
 - **Web / climb:** Creation + Order: patterned, gripping structure. [DRAFT]
 - More blends are to come, and the drafts above still need confirming. [OPEN]
 
