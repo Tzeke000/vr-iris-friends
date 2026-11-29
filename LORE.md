@@ -184,15 +184,15 @@ Opposites sit across from each other. Neighbours blend easily; opposites fight a
 ### The two levers
 
 - **Which** roots you layer (the ingredients).
-- The **ratio** between them. Ratios split infinitely (1/3, 1/100, 1/10,000…), so a tiny shift makes a whole new effect.
-- **Ratio example:** 1/3 Death + 2/3 Destruction gives **fire**; push further toward Destruction and you get an **explosion**; push toward Death and you get something colder, decaying, smothering.
+- The **ratio** between them, written in **tenths**: every recipe adds up to **10 parts**. Any root can go in as a tiny bit (1 part) or a lot (9 parts). Tenths are the standard way recipes are written; masters can split finer, and a tiny shift makes a whole new effect.
+- **Ratio example:** 5 Destruction + 4 Motion + 1 Light gives **fire**; push Destruction and Motion harder and you get an **explosion**; lean toward Light and you get a hot, bright, steady flame like a torch.
 - **Layering example ("magic chemistry"):** Creation + Stillness gives **earth**; Creation + Life gives **water**; earth + water gives **mud**; add Life to purify it and you get **clean, healing water**. Effects are built step by step, on purpose, like mixing reagents rather than casting a fixed spell.
 
 ### Named blends (cultural names, not new roots)
 
 Mortals name common, stable recipes the way we say "orange" instead of "red + yellow". Different peoples, traditions and planets name and favour different blends, which is why specialisation exists.
 
-- **Fire:** about 2/3 Destruction + 1/3 Death; push Destruction for an explosion. (Another reading, Dark + Destruction, has also come up; the exact recipe is still to be confirmed.) [OPEN]
+- **Fire:** 5 Destruction + 4 Motion + 1 Light. Destruction consumes, Motion makes it restless and spreading, Light gives the glow and heat. The Light is what sets fire apart from storm. Push Destruction and Motion for an explosion.
 - **Water:** Creation + Life. Hard for heat-adapted peoples.
 - **Earth / stone:** Creation + Stillness: matter made to hold still and keep its shape. Can lean Creation (build) or Destruction (break).
 - **Mud:** earth + water (Creation + Stillness + Creation + Life).
@@ -726,7 +726,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
 - Core senses: how far they reach.
-- More named blends; the exact fire recipe; where wind, lightning and web sit on the Wheel; which recipes each people uses.
+- More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
 - Do the free Aregones outside Earth's solar system know about the trap? Have there been rescue attempts?
 - What happens to ordinary souls after death.
