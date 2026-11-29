@@ -35,6 +35,13 @@
 - It can be used for evil. There is no moral safety rail built into the power itself.
 - Raw frequency/vibration itself may be the Aregones' own domain, the "true" power that the ten roots of the Power Wheel are expressions of: Aregones work the substrate, mortals work the blends. [DRAFT]
 
+## What happens to a soul at death
+
+- A soul is a **pattern of vibration**. At death that pattern dissolves back into the universe's background hum, like a note fading into a room.
+- So both Crepundian beliefs are half right: the self as a shape is gone (destruction), but its energy is released and carries on (release).
+- **Strong souls can leave lingering echoes** before they fully fade, the same way an Aregone's echo can remain after its core is destroyed.
+- **Echoes can be captured.** An Aregone, or anyone with the ability, can catch an echo after death and put it through a **cycle of rebirth**. This is the same principle the trap on Nibiru uses to force captive Aregones into new incarnations on Earth.
+
 ## Dimensions
 
 - Experiment #191 has **three spatial dimensions** plus time.
@@ -313,7 +320,7 @@ The Great Tester's chosen people are among the first life in #191 (about 0.3–0
 - They treated her as their god; she was kind and generous at first.
 - She taught them vibration as magic. The species has elemental affinities: **dark, light, destruction, creation, death, life, motion, stillness, order, chaos**.
 - Endless praise over an immense span bred **arrogance**.
-- Before her teaching, the Crepundia saw death as a release and a celebration. After it, they came to believe ordinary death means **destruction**. (What truly happens to ordinary souls is not decided.) [OPEN]
+- Before her teaching, the Crepundia saw death as a release and a celebration. After it, they came to believe ordinary death means **destruction**. (What truly happens is in *What happens to a soul at death*, section 1.)
 
 ### The question and the fall
 
@@ -742,7 +749,6 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
 - When the free Aregones learn of the trap, and when and how rescue attempts happen.
-- What happens to ordinary souls after death.
 
 **The Hunters, the war and the trap**
 - More about Test One; the Crepundian sub-species (including the wardens'); their culture before and after the genocide.
