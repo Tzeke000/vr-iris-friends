@@ -466,7 +466,10 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
   - **The barrier:** selected wardens with their **Creation and Life channels** open sustain a **dome or bubble around the whole solar system** through coordinated chanting and group energy work. **Creation** forms the enclosure. **Life** dims the captives' vitality and their hold on who they are, which keeps their memories suppressed and the reincarnation loop turning.
 - Aregones can **enter**, but their vibrations **cannot pass back out**. (What else can or can't cross, such as ships, light or matter, is not defined.) [OPEN]
 - Its effects: captive projections can't return to their true cores; a dead vessel leads to another incarnation inside the system; memory suppression wears away their sense of self. The barrier does not mean their distant cores have been destroyed.
-- What the machine physically is, how it works with the ritual, and whether it can be found and disabled are open questions. [OPEN]
+- **What the machine is:** a **gigantic temple**. Inside stands a **monolith**, surrounded by pictures of the wars and statues, and almost every surface is covered in **runes** that boost the wardens' vibration.
+- It is **ancient rune-magic machinery**, not modern machinery: mechanisms driven by carved vibration patterns.
+- **Rune-crafters** work there constantly, carefully carving new runes to strengthen the temple's hold on the trap around Earth's solar system.
+- How exactly the machine and the chanting work together, and whether it can be found and disabled, are not set. [OPEN]
 
 ### The wardens and the colony
 
@@ -767,7 +770,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
-- What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
+- How exactly the trap temple and the chanting work together, and whether it can be found and disabled.
 - Who or what is on Mars to be born into.
 - How the Vey calendar lines up with Earth's.
 
