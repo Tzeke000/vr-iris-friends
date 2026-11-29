@@ -1,405 +1,741 @@
 # EXPERIMENT #191 — THE LORE
 
-### The Universe is named: **EXPERIMENT #191** (that's literally what it was to the Aregones — a logged lab run)
-*The canon of the Experiment #191 universe — the world LUMEN lives in. Items marked [DRAFT] are not locked yet.*
+*The canon of the Experiment #191 universe, the world LUMEN lives in.*
+
+**Marks used:** **[OPEN]** = not decided yet. **[DRAFT]** = a working idea, not locked. Everything unmarked is canon.
+
+## Contents
+
+1. The universe: its rules
+2. The Aregones
+3. The Power Ladder and the Power Wheel
+4. The generations
+5. The Aregones' groupings and the two throughlines
+6. The full timeline
+7. Places and species
+8. LUMEN: the city and its world
+9. The protagonist and story seeds
+10. Still open
 
 ---
 
-# THE RULES OF THE UNIVERSE
-*(The physics of the universe.)*
+# 1. The Universe: Its Rules
 
-### The Fundamental Force: VIBRATION
+## The name
+
+- The universe is named **EXPERIMENT #191**. That is literally what it was to the Aregones: a logged lab run.
+- The story's working title is still to be chosen. [OPEN]
+
+## The fundamental force: vibration
+
 - All power is the manipulation of **vibration**.
-- Treated as physics, not mystery. "Magic" is just vibration-use by physical beings.
-- **It was DISCOVERED, not invented** — it was always there, like physics. Anyone could rediscover it. (Story potential: mortals finding it on their own.)
-- **It has a COST.** Using it is like using muscles/energy — it depletes you. Overuse exhausts.
-- **It can be used for evil.** No moral safety rail built into the power itself.
+- It is physics, not mystery. "Magic" is just vibration used by physical beings.
+- It was **discovered, not invented**. It was always there, like physics, and anyone could rediscover it.
+- It has a **cost**. Using it is like using muscles or energy: it depletes you, and overuse exhausts you.
+- It can be used for evil. There is no moral safety rail built into the power itself.
+- Raw frequency/vibration itself may be the Aregones' own domain, the "true" power that the six roots of the Power Wheel are expressions of: Aregones work the substrate, mortals work the blends. [DRAFT]
 
-### The Aregones (the source beings)
-- Beings *of vibration* — essentially non-physical.
-- Their whole self (soul, mind, identity) lives in a single **CORE** = a **dense ball of frequencies.**
-- **The Core is the only thing that kills them.** Destroy core = death.
-- **TWO LAYERS OF DEATH:** After the core is destroyed, an **echo** can remain. The echo can be killed *with vibration* — and that is **true, final death.**
-- Core trains like a muscle:
-  - Young/untrained ≈ fragile as a **paperclip**
-  - Ancient/forged ≈ strong as **5× bedrock**
-- Core can be trained to **morph into different shapes.**
-- **SLEEP:** Not normally needed. But after burning huge energy at once, an Aregone may **sleep for years or decades** to recover strength.
-- **WHO CAN KILL ONE:** Anyone with a way to break the core — *not just other Aregones.* (Mortals could find a way. Big for later eras.)
+## Dimensions
 
-### Reproduction (Aregones must BUILD a child)
-- A new Aregone is **deliberately MADE / built** — not automatically conceived. No biology does it for them.
-- It **costs energy**, so it's done across **sleep cycles** (ties into the sleep mechanic).
-- **More partners = easier** (work/energy shared): **1 can do it, 2 is typical, up to ~5 possible.**
-- Partners deliberately choose others who **think differently but still get along** — on purpose, so the child comes out **well-rounded.**
-- **IMPLICATION:** an Aregone child is a **deliberate synthesis of differing minds** — designed, not a dice roll. *Who the parents were ideologically = who the child fundamentally is.* (So a lost parent = losing part of your own architecture.)
+- Experiment #191 has **three spatial dimensions** plus time.
+- The Aregones' home universe had **four spatial dimensions plus time**: five dimensions in all. Arriving here took away an entire direction of movement and greatly reduced their perception of time (see *Foresight*, below).
 
-### Bodies & Astral Projection
+---
+
+# 2. The Aregones (the source beings)
+
+- Beings **of vibration**, essentially non-physical.
+- Their whole self (soul, mind, identity) lives in a single **core**, a dense ball of frequencies.
+- They came from an **older universe**, where they were **scientists**. About 300 of them were pulled into Experiment #191 at its birth (see Era 0).
+- Their home universe was never given a name; they never felt the need to name it.
+- Essentially **immortal**: alive as long as the core survives.
+- About **437 Aregones** exist in the universe as of the Earth-2026 era: the original ~300 plus the children made since.
+
+## Appearance
+
+![Two Aregone cores — young (colourful) and ancient (inky black)](lore/aregone_cores.jpg)
+
+*Concept art: a young Aregone (colourful) and an ancient one (inky black). The colour darkens toward inky black with age.*
+
+- Each Aregone is a roughly **beach-ball-sized sphere**. Its size stays about the same for its whole life; age and power change its weight, its shell and its colour, not its size.
+- Inside the larger sphere sits a distinct **central core**.
+- The **shell** is a protective layer the Aregone generates around itself.
+- **Young:** a translucent outer form, full of **colourful** swirling frequency patterns that shift with **mood**, and a clearly visible central core. A young Aregone literally cannot hide its feelings.
+- **Old:** the colour darkens with age toward **inky black**. A very old Aregone is a milky black, partly see-through form, like murky black ink, and its centre is very hard to make out.
+- Shell darkness is a read of age and power at a glance.
+- Every Aregone bends the space around it with a visible **distortion**, and its vibration ripples out into the world nearby.
+- **Hardness** trains like a muscle: a young, untrained core is about as fragile as a **paperclip**; an ancient, forged one is about **5× as strong as bedrock**.
+- The core can be trained to **morph into different shapes**.
+- The size of the inner core compared with the whole sphere has not been set. [OPEN]
+
+## Weight: the constant-effort rule
+
+- Weight scales massively with age and strength. Young cores are light.
+- The strongest, most ancient cores weigh about as much as **a large asteroid to a small moon** each. For scale, about **100–150 maxed-out elder cores together ≈ the mass of Earth**.
+- The core's mass is **always real and present**. An Aregone floats and moves by frequencies the way a human stays upright with muscles: constantly, automatically, barely noticed. Aregones never switch their weight off; they are always holding themselves up.
+- **Collapse is rare.** It takes total exhaustion, draining to the absolute bottom, like a person so spent they finally fall over. Elders are stable almost always.
+- **The scale is catastrophic:** to the Aregone, collapsing is just "falling over". To whatever lies beneath an ancient core (a city, a moon, a planet) it can be an extinction event. "Like an ant crushed under a human who simply sat down. No malice required."
+- This explains dead or shattered worlds ("an Aregone slept here"). It can be a weapon (force an elder to overspend near a populated world) or a sacrifice (an elder choosing where to collapse). It is also why elders fear their own exhaustion and need guardians to move them somewhere safe before they drop.
+
+## Death: two layers
+
+- Destroying the **core** is death. The core is the only thing that kills them.
+- After the core is destroyed an **echo** can remain. Destroying that echo **with vibration** is true, final death.
+- **Anyone** with a way to break the core can kill an Aregone, not just other Aregones. Mortals could find a way.
+- The first Aregone ever to die was the **Great Tester**, killed by a Hunter (see the timeline).
+
+## Sleep
+
+- Not normally needed. After burning huge energy at once, an Aregone may **sleep for years or decades** to recover.
+
+## Bodies and astral projection
+
 - Aregones can **create physical bodies** and **astral-project** into them.
-- Some build a body matching a local species and project in (the **"John Carter" model**).
-- **THE KEY VULNERABILITY:** While projecting, their true body/core **cannot move** and is exposed. Needs a guard.
-- **Kill the made-body and they're cut off** / lose that vessel. Same rule, remote version.
+- Some build a body that matches a local species and project into it: the **"John Carter" model**.
+- **The key vulnerability:** while projecting, the true body/core **cannot move** and is exposed. It needs a guard.
+- Kill the made body and the Aregone is cut off and loses that vessel.
 
-### Vibration-users (physical beings / "mages")
-- Physical species can be *taught* vibration. Far weaker than Aregones. Manifests as **spellcasting/magic.**
+## Language: three languages fused into one, spoken through frequency
 
-### Aregone Language (three languages fused into one, spoken through frequency)
-- Works on **three levels at once**:
-  1. **Emotional** — convey complex feelings directly.
-  2. **Experiential** — transmit actual experiences/memories (e.g. *show* a picture of a thing AND convey "this is dangerous").
-  3. **Recorded/Coded** — a precise, Morse-like symbolic layer for exact information.
-- Tied to the power ladder: language **is** vibration-use — the better the core, the more one can "say."
+It works on three levels at once:
 
----
+1. **Emotional:** convey complex feelings directly.
+2. **Experiential:** transmit actual experiences and memories (show a picture of a thing and convey "this is dangerous" at the same time).
+3. **Recorded/coded:** a precise, Morse-like symbolic layer for exact information.
 
-# THE FOUNDING FACTIONS (from the original ~300)
-*Not 300 individuals to track — positions defined by "what do we do now that we're stuck here?"*
-- **The Returners** — obsessed with reopening the way home.
-- **The Stayers** — had nothing back home; want to stay.
-- **The Would-Be Gods** — see an empty cosmos as godlike opportunity.
-- **The Parents** — made children in this universe (your protagonist descends from this line).
-- **★ The Destroyers** — believe **destroying this universe sends them home.** → **MAJOR THROUGHLINE.**
+Language **is** vibration-use, so it is tied to the power ladder: the better the core, the more one can "say".
 
----
+## Foresight
 
-# THE TWO THROUGHLINES (the spine of the whole timeline)
-1. **THE DESTROYERS** — Aregones trying to wreck the universe to get home. Always ticking, every era.
-2. **THE HUNTERS** — A planet of beings who once worshipped an Aregone as a **god**. That Aregone judged them **"flawed" and tried to wipe them out** (betrayal). Survivors later learned of the Destroyers too. Now they **hunt ALL Aregones to extinction** — they don't separate good from bad. Tragic + dangerous.
+- Aregones sense **possible futures**: futures that can still be prevented, never a guaranteed fate.
+- In their home universe an Aregone might sense a possible death about **a year** ahead. In Experiment #191 the warning might be only **three to five seconds**. (These are examples, not fixed ranges.)
+- Their perception of both past and future is impaired here. How they sense the past is not defined. [OPEN]
 
-> **THE VISE:** Destroyers want to end everything. Hunters want to kill the only beings who could stop them — and can't tell friend from foe. The protagonist is crushed between the two.
+## Senses
 
----
+- A core's frequency senses can be **interfered with, overwhelmed or blinded**. The exact limits and ranges are not set. [OPEN]
 
----
+## Reproduction: an Aregone child is built
 
-# THE POWER LADDER (how vibration is learned & used)
-*Learned like an instrument: you must HEAR before you can PLAY, and play simple before complex. The core-as-muscle rule decides how high anyone climbs.*
+- A new Aregone is **deliberately made**, not conceived. No biology does it for them.
+- It **costs energy**, so it is done across **sleep cycles**.
+- More partners make it easier: **one can do it, two is typical, up to about five** are possible.
+- Partners deliberately choose others who **think differently but still get along**, so the child comes out well-rounded.
+- So an Aregone child is a deliberate blend of differing minds, designed rather than a roll of the dice. Who the parents were in mind is who the child fundamentally is, and losing a parent means losing part of your own make-up.
+- Children made **inside #191 start weaker** than children made in the home universe. This was the Great Tester's discovery.
+- The Aregones have not worked out how to give beings native to this universe their own full capabilities. Something they need is still missing.
 
-- **Tier 1 — SENSE:** Perceive frequencies. Read the vibration of objects, people, emotions, environment. Perception only, no output. (Where the young start.)
-- **Tier 2 — INFLUENCE:** Nudge existing vibrations — soothe, agitate, push, dampen. Subtle effects on what's already there.
-- **Tier 3 — MANIPULATE:** Move/reshape matter & energy directly — shatter, shield, levitate, heal. Includes **canceling/countering** another's vibration (noise-canceling-headphones principle as a counter to enemy power).
-- **Tier 4 — ARRANGE:** The atomic level. Literally rearrange atoms — transmute, restructure matter. Rare, costly, mark of a trained/ancient core.
-- **Tier 5 — CREATE:** Build matter/energy from raw frequency itself (e.g. making physical bodies). The ceiling. Most expensive feat — the kind that drops an Aregone into years/decades of sleep.
+## Vibration-users (physical beings, "mages")
 
-### The Caps (what makes the power scaling feel real)
-- **Mortal mages:** cap low — roughly **Tier 2–3**, rare prodigies brush higher. This is WHY Aregones are gods to them: same force, vastly different mastery.
-- **Aregones:** live in the **upper tiers**; ancient/forged cores reach **Tier 4–5**.
-- *(Set the exact walls as you go — the gap is the point.)*
+- Physical beings can use vibration too. They are far weaker than Aregones, and for them it shows up as spellcasting and magic.
+- **The potential is inborn.** Beings are born with inherited **affinities**, but using and refining the power takes **learning and practice**. Over time a person can develop access beyond the affinity they were born with.
+- **Humans are broken antennas:** human biology cannot properly manipulate frequencies ("super bad or super weak antenna").
+
+## Resonance channels
+
+- A being's access to each of the six roots runs through a **resonance channel**.
+- An open or heightened channel gives access or sensitivity to that root. Real capability still needs understanding and practice.
+- Other channels can potentially be developed over time.
+- Peoples mix, and mixed heritage brings mixed channels.
 
 ---
 
-# THE GENERATIONS (knowledge declines over time — a slow tragedy)
-- **1st Gen (the Founders):** The masters. Sophisticated enough to **test black holes with their own power.** Full, research-level understanding of vibration — like a surgeon knows the body, not just "I can move my arm."
-  - Also the **keepers of an entire CULTURE** from long lives across two universes: **art, music, fighting, sport, and much more.** They carry the old world inside them.
-- **Later Gens (incl. the protagonist, 3rd/4th):** Taught by the gen before — strong fundamentals, but **taught knowledge ≠ complete knowledge.** They have **gaps**, and some **techniques are lost** when 1st-gen elders die before passing everything on.
-  - The protagonist **KNOWS they have gaps** — knows the Founders could do things they can't. Recovering lost first-gen mastery = a **power-progression arc.**
-  - The gaps are **grief-shaped:** a parent's half-taught song, an elder's art style, a discipline never finished before that elder was killed. Every missing technique = a person who's gone.
+# 3. The Power Ladder and the Power Wheel
 
-### Why this raises the stakes
-- Aregones are **essentially immortal** (live as long as the core survives). So **every first-gen death = permanent loss of irreplaceable knowledge AND culture.**
-- The Hunters aren't just murdering — they're committing **cultural genocide**, burning the deepest library in the cosmos one mind at a time. The longer the hunt runs, the weaker and poorer the species becomes.
+## The Power Ladder (how vibration is learned and used)
 
----
+Vibration is learned like an instrument: you must hear before you can play, and play simple pieces before complex ones. How strong the core is decides how high anyone climbs.
 
-# THE TIMELINE
+- **Tier 1 — Sense:** perceive frequencies; read the vibration of objects, people, emotions, the environment. Perception only, no output. Where the young start.
+- **Tier 2 — Influence:** nudge existing vibrations: soothe, agitate, push, dampen.
+- **Tier 3 — Manipulate:** move and reshape matter and energy directly: shatter, shield, levitate, heal. This includes **cancelling or countering** another's vibration, the noise-cancelling-headphones principle.
+- **Tier 4 — Arrange:** the atomic level. Literally rearrange atoms, transmute, restructure matter. Rare, costly, the mark of a trained or ancient core.
+- **Tier 5 — Create:** build matter and energy out of raw frequency (for example, making physical bodies). The ceiling and the most expensive feat, the kind that sends an Aregone into years or decades of sleep.
 
-## ERA 0 — THE ARRIVAL ("The Successful Failure")
-- In an older universe, ~300 Aregone **scientists** (multiple departments) ran an experiment to make a black hole. It **worked** — and pulled them all in.
-- They emerge into *our* universe at its birth.
-- Ground-state: grief (loved ones left behind), blame, no way home. Factions form (above).
+### The caps
 
-## ERA 1 — THE BIG BANG & THE FORMING COSMOS
-- Universe expands **fast**; stars/galaxies/planets form. Universe is **mostly empty** — Aregones scattered and rare. Encounters are events.
-- Aregones persist (immortal while core survives). Some keep to themselves; some go out and reveal themselves; some use made-bodies (John Carter model).
+- **Mortal mages usually reach Tier 2–3**; rare prodigies brush higher. That is usual achievement, not a proven absolute ceiling. A long life allows deeper understanding, but long life alone is not enough.
+- This gap is why Aregones are gods to mortals: the same force, vastly different mastery.
+- **Aregones** live in the upper tiers; ancient, forged cores reach Tier 4–5.
+- The exact walls between mortals and Aregones are still to be set. [OPEN]
 
-## ERA 2 — THE FIRST MEDIEVAL MAGIC ERA
-- On a planet formed **close to the Big Bang.** Intelligent beings arise; Aregones teach them vibration → first **mages.** Medieval tech + magic.
+## The Power Wheel (the magic system)
 
-## ERA ~0.3–1.5 BILLION YEARS ABB — THE BETRAYAL (origin of the Hunters)
-*Timeline anchor: the Great Tester's species is one of the FIRST life in #191 (~0.3–0.5 bn yrs after the Big Bang — scientifically the earliest life could plausibly arise). Worship lasts ~1 bn years. Genocide ~1.5 bn ABB. This is ANCIENT history by the protagonist's era — the Hunters have had billions of years to grow.*
+Everything is frequency. The "elements" mortals name are blends of **six root frequencies** in different **ratios**. Six roots give infinite effects, the way every colour is three primaries in ratio or every chord is frequencies layered in proportion. A master mage is a composer or painter of frequency; a novice manages only crude, lopsided mixes.
 
-### The Great Tester (she / motherly traits)
-- The **first Aregone child ever made** inside Experiment #191. Named "Great Tester" because she was the **first test** of whether Aregones could reproduce in this universe. Essentially the first child.
-- **Key discovery:** children made *inside* #191 start **WEAKER** than children made outside (in the home universe). (Ties into generational decline.)
-- Grew into a normal part of Aregone society, then chose to **teach an early intelligent species.**
+### The six roots: three opposing pairs
 
-### The Worship (~1 billion years)
-- Treated as their **god.** Kind and generous at first.
-- Taught them vibration-as-magic. The species has **elemental affinities: dark, light, destruction, creation, death, life.**
-- Endless praise over an immense span bred **arrogance.**
+- **Creation ↔ Destruction**
+- **Life ↔ Death**
+- **Light ↔ Dark**
 
-### The Question & the Fall
-- Their **finest mind (he)** asks, out of pure curiosity: *"Why are you our god? Why should you be?"*
-- Arrogant, she **coldly refuses to answer** — "I don't need to answer you." He's offended; he only asked to understand.
-- His wounded curiosity curdles into a movement to **find their OWN "why"** and shun the god. A faction forms.
-- She tries to win them back. When the **same man — now old — spits in her face**, her pride snaps.
+Opposites sit across from each other. Neighbours blend easily; opposites fight and can cancel each other (see counter-casting).
 
-### The Genocide & Abandonment
-- She slaughters **2/3 of the planet** — sparing no age or gender — to "teach them a lesson."
-- Then **abandons them for 300 years.**
-- In that time their grief hardens into **THE HUNTERS.** They later learn the deeper horror: there are **more of her kind**, and some (the **Destroyers**) want to end all of #191.
-- Conclusion: they hunt **ALL Aregones to extinction**, unable to tell good from bad.
+### The two levers
 
-> **The tragedy cuts both ways:** a species punished for *thinking*, and a god undone by *praise*. The Hunters are right to fear and wrong about whom to blame.
+- **Which** roots you layer (the ingredients).
+- The **ratio** between them. Ratios split infinitely (1/3, 1/100, 1/10,000…), so a tiny shift makes a whole new effect.
+- **Ratio example:** 1/3 Death + 2/3 Destruction gives **fire**; push further toward Destruction and you get an **explosion**; push toward Death and you get something colder, decaying, smothering.
+- **Layering example ("magic chemistry"):** Creation + Light gives **earth**; Creation + Life gives **water**; earth + water gives **mud**; add Life to purify it and you get **clean, healing water**. Effects are built step by step, on purpose, like mixing reagents rather than casting a fixed spell.
 
-## ERA — THE STORY OPENS (protagonist's era)
-- Generations after the Betrayal.
-- *(Add eras between as the timeline grows — it's huge.)*
+### Named blends (cultural names, not new roots)
 
----
+Mortals name common, stable recipes the way we say "orange" instead of "red + yellow". Different peoples, traditions and planets name and favour different blends, which is why specialisation exists.
 
-# THE PROTAGONIST
-- A **3rd or 4th generation Aregone** — born *in this universe*, long after the Betrayal.
-- **Raised KNOWING the full history** — taught by their parents. This is a story of **carrying a burden, not discovering one.**
-- **Inherited a war they didn't start** — hunted for an ancestor's crime, while the real threat (Destroyers) is among their own kind.
-- **Parents:** one **dead**, one **alive** when the story opens.
-  - Surviving parent = living link to deep lore; carries ancestral guilt + fresh grief; raising a hunted child alone. [Tone TBD: hardened? broken? preparing them for war?]
-  - Lost parent = the driving wound; proof the threat is real and personal.
-  - **Open mystery:** which parent died, how, and to whom (Hunters? Destroyers? something else?) — can power the whole first arc.
-
----
-
-# OPEN QUESTIONS / SEEDS
-- **Universe = Experiment #191.** → implies **190 came before.** What were they? (failures? other cosmoses? hook for later.)
-- Name the founding factions properly (the Destroyers especially deserve a name).
-- Whose POV — only the protagonist, or multiple across eras?
-- Where exactly does the *book* open in the protagonist's life?
-- Which parent died, how, and by whom?
-- Does any Returner/Destroyer ever *succeed*, even partially?
-- First Aregone death in history = a huge lore moment. When?
-
----
-
----
-
-# ════════════════════════════════
-# CATEGORY LAYER (look-up reference)
-# ════════════════════════════════
-*The second half of the doc. Timeline above = what happened. Category layer = what things ARE. Start of the "both" structure.*
-
----
-
-## SPECIES PROFILE: THE AREGONES
-
-### What they are
-- Beings **of vibration** — non-physical. Their entire self (soul, mind, identity) lives in a single **CORE**.
-- Originated in an **older universe** as **scientists**; ~300 pulled into Experiment #191 at its birth via their own black-hole experiment ("the successful failure").
-- Essentially **immortal** — alive as long as the core survives.
-
-### The Core — appearance
-- **Size:** about **beach-ball sized** (stays roughly constant; age/power change weight & shell, not size).
-- **Shell:** a protective layer they generate over the core.
-  - **At birth:** translucent — you can see **swirling colors inside that shift with MOOD.** (A young Aregone literally cannot hide its feelings.)
-  - **With age/strength:** shell **darkens**, eventually **opaque black** — colors hidden. An ancient Aregone is an unreadable black sphere.
-  - **Shell darkness = a power/age read at a glance.**
-- **Hardness (trainable like a muscle):** young/untrained ≈ **paperclip**; ancient/forged ≈ **5× bedrock.** Can be trained to **morph into different shapes.**
-
-### The Core — weight
-- Weight scales massively with age/strength. Young = light.
-- **Strongest/most ancient cores** ≈ **large asteroid to small-moon mass EACH.**
-- Scale benchmark: **~100–150 maxed-out elder cores combined ≈ the mass of Earth.**
-- **Movement / the constant-effort rule:** the core's mass is **ALWAYS real and present.** It floats and moves via frequencies the way a human stays upright with muscles — **constant, automatic, barely noticed.** They are NOT "switching weight on/off"; they are perpetually holding themselves up.
-  - **Collapse is rare** — it takes *total exhaustion* (draining to the absolute bottom), like a person so spent they finally fall over. Elders are stable almost always.
-  - **But the scale-asymmetry is catastrophic:** to the Aregone, collapsing is just "falling over." To whatever is beneath an ancient core — a city, a moon, a planet — it can be an **extinction event.** Like an ant crushed under a human who simply sat down. No malice required.
-  - **Story uses:** explains dead/shattered worlds ("an Aregone slept here"); a weapon (force an elder to overspend near a populated world); a sacrifice (choose where to collapse); a reason elders fear their own exhaustion and need guardians to move them somewhere safe before they drop.
-
-### Death (two layers)
-1. Destroy the core → death.
-2. An **echo** may remain → kill the echo **with vibration** → **true, final death.**
-
-### Sleep
-- Not normally needed. After burning **huge energy at once**, may **sleep years/decades** to recover.
-
-### Bodies & Projection
-- Can **create physical bodies** and **astral-project** into them (incl. bodies matching a local species — "John Carter" model).
-- While projecting, the true body/core **can't move** and is exposed. Kill the made-body → cut off / vessel lost.
-
-### Language
-- Three languages fused into one, spoken through **frequency**, on three levels: **emotional** (convey feelings), **experiential** (transmit memories/experiences), **recorded/coded** (precise Morse-like layer).
-
-### Reproduction
-- A child must be **deliberately built** (not conceived), **costs energy**, done across **sleep cycles**. 1 possible, **2 typical**, up to ~5. Partners pick others who **think differently but get along** → a **well-rounded** child. Child = deliberate synthesis of minds.
-- Children made **inside #191 start weaker** than those made in the home universe.
-
-### Power (see THE POWER LADDER above)
-- Live in the upper tiers (Sense → Influence → Manipulate → Arrange → Create). Ancient cores reach **Arrange/Create.** Mortals cap ~Tier 2–3.
-
-### Open seeds for this profile
-- *(Sleeping-weight: RESOLVED — see "Weight & the constant-effort rule" above.)*
-- Do cores have any other senses/limits worth defining (range of frequency-sight, can they be "blinded," etc.)?
-
----
-
-## THE POWER WHEEL (the universe\'s magic system)
-*Everything is frequency. The "elements" mortals name are just blends of six root frequencies in different RATIOS. Six roots → infinite effects. Real-world parallel: like how every color = 3 primaries in ratio, and every chord = frequencies layered in proportion. A master mage is a composer/painter of frequency; a novice manages only crude, lopsided mixes.*
-
-### The 6 Roots (three opposing pairs)
-```
-            CREATION
-               |
-     LIGHT ----+---- DARK
-               |
-          DESTRUCTION
-
-        LIFE  <-->  DEATH     (third axis)
-```
-- **CREATION ↔ DESTRUCTION**
-- **LIFE ↔ DEATH**
-- **LIGHT ↔ DARK**
-Opposites sit across from each other. Neighbors blend easily; opposites fight (and can cancel — see counter-casting).
-
-### The two levers of magic
-1. **WHICH roots you layer** (the ingredients).
-2. **The RATIO between them** (the proportions) — and ratios **split infinitely** (1/3, 1/100, 1/10,000…), so a tiny shift = a whole new effect.
-
-**Example (ratio changes everything):**
-- 1/3 Death + 2/3 Destruction → **Fire**
-- push the ratio further toward Destruction → **Explosion**
-- push toward Death → something colder/decaying/smothering
-
-**Example (sequential layering — "magic chemistry"):**
-- Creation + Light → **Earth**
-- Creation + Life → **Water**
-- Earth + Water → **Mud**
-- add **Life** to purify → **clean / healing water**
-Effects are **built step by step, intentionally** — like mixing reagents, not casting a fixed spell.
-
-### Named Blends (starter recipes — these are CULTURAL names, not new roots)
-*Mortals name common, stable recipes the way we say "orange" instead of "red+yellow." Different sub-species / traditions / planets name & favor different blends — which is WHY specialization exists.*
-
-| Named "element" | Recipe (roots) | Notes |
-|---|---|---|
-| Fire | ~2/3 Destruction + 1/3 Death | push Destruction → Explosion |
-| Water | Creation + Life | hard for heat-adapted peoples |
-| Earth / Stone | Creation + Light | can lean Creation (build) or Destruction (break) |
-| Mud | Earth + Water | i.e. Creation+Light + Creation+Life |
-| Healing | Life (often + Creation) | purify, mend, restore |
-| Decay / Rot | Death (+ a little Destruction) | the slow opposite of Fire |
-| *(add your own)* | | |
+- **Fire:** about 2/3 Destruction + 1/3 Death; push Destruction for an explosion. (Another reading, Dark + Destruction, has also come up; the exact recipe is still to be confirmed.) [OPEN]
+- **Water:** Creation + Life. Hard for heat-adapted peoples.
+- **Earth / stone:** Creation + Light. Can lean Creation (build) or Destruction (break).
+- **Mud:** earth + water (Creation + Light + Creation + Life).
+- **Healing:** Life, often plus Creation. Purify, mend, restore.
+- **Decay / rot:** Death plus a little Destruction. The slow opposite of fire.
+- More blends are to come, including where wind, lightning and web/climb powers sit on the Wheel. [OPEN]
 
 ### Rules of the system
-- **Not arbitrary — every blend is a specific FREQUENCY.** A fireball is the frequency-signature of Destruction+Death at a set ratio.
-- **Counter-casting:** knowing a blend\'s frequency lets you **cancel/unmake** it with the counter-frequency (Tier 3 on the Power Ladder — the noise-canceling principle).
-- **Mastery = precision of ratio.** Novices = crude lopsided mixes; masters = exact, infinitely fine control.
-- **6 roots stay fixed.** Do NOT add a 7th root — the elegance is that six explains everything. Everything else is a named blend.
-- **Possible special status:** raw **frequency/vibration itself** may be the Aregones\' domain — the "true" power the 6 roots are merely expressions of. (Aregones manipulate the substrate; mortals manipulate the blends.) [SEED]
+
+- Not arbitrary: every blend is a specific **frequency**. A fireball is the frequency signature of its roots at a set ratio.
+- **Counter-casting:** knowing a blend's frequency lets you cancel or unmake it with the counter-frequency (Tier 3, the noise-cancelling principle).
+- **Mastery = precision of ratio.**
+- **The six roots are fixed. There is no seventh root.** Six explains everything; everything else is a named blend.
 
 ---
 
-## SPECIES PROFILE: THE CREPUNDIA (the Hunters)
-*Singular: **a Crepundian.** The species whose betrayal by the Great Tester created the Hunters (see Timeline → The Betrayal).*
+# 4. The Generations (knowledge declines over time — a slow tragedy)
 
-### Build & biology
-- **Bipedal humanoid REPTILES** — a broad species with **many sub-species**: snake-folk, lizard-folk, turtle-folk, and more.
-- Heat- and humidity-adapted to an extreme degree.
-
-### Homeworld
-- Brutally **hot and humid** — terrain is **hot desert and Amazon-style rainforest.**
-- **100°F (38°C) on a COLD day.** They\'re adapted to heat the way humans are to mild climates.
-
-### Magic (uses the Power Wheel)
-- Most Crepundians can use **all six roots** — **but Water (Creation + Life) comes hard to many of them.**
-  - *In-world logic:* a desert/heat people naturally lean toward Destruction/Death/Light blends (fire, stone, decay); the Creation+Life cooling blends run against their nature and environment.
-- **Sub-species specialize** — certain reptilian lineages are markedly better at specific roots/blends. *(Define per sub-species as you build them out.)*
-
-### Role in the story
-- Once worshipped the **Great Tester** as their god (~1 billion years). After her betrayal and genocide of 2/3 of the planet, the survivors became **THE HUNTERS** — now hunting **all Aregones to extinction**, unable to tell good from bad.
-
-### Open seeds for this profile
-- Name the major **sub-species** and their magical specialties.
-- What did the Crepundia look like *before* vs *after* the genocide — culturally? A grief-forged hunter-culture.
-- Do they have anti-Aregone weapons/techniques specifically built to **break cores**? (They\'d have spent billions of years developing them.)
+- **First generation (the Founders):** the masters. Sophisticated enough to test black holes with their own power, with a full, research-level understanding of vibration ("like a surgeon knows the body, not just 'I can move my arm'").
+  - They also keep an entire **culture** from long lives across two universes: art, music, fighting, sport and more. They carry the old world inside them.
+- **Later generations (including the protagonist, 3rd/4th):** taught by the generation before. Strong fundamentals, but **taught knowledge ≠ complete knowledge**. They have gaps, and some techniques are lost when first-generation elders die before passing everything on.
+  - The gaps are **grief-shaped:** a parent's half-taught song, an elder's art style, a discipline never finished before that elder was killed. Every missing technique is a person who's gone.
+- **Why it raises the stakes:** every first-generation death is a permanent loss of knowledge and culture that can't be replaced. The Hunters aren't just murdering; they're committing **cultural genocide**, "burning the deepest library in the cosmos one mind at a time". The longer the hunt runs, the weaker and poorer the species becomes.
 
 ---
 
-*End of current canon. Keep going whenever you're ready.*
+# 5. The Aregones' Groupings and the Two Throughlines
+
+## The groupings (from the original ~300)
+
+These are loose **tendencies** among the Aregones, not formal organisations: positions defined by "what do we do now that we're stuck here?"
+
+- **The Returners:** obsessed with reopening the way home.
+- **The Stayers:** had nothing back home; want to stay.
+- **The Would-Be Gods:** see an empty cosmos as a godlike opportunity. Veyron, maker of the Vey System, is one.
+- **The Parents:** made children in this universe. The protagonist descends from this line.
+- **The Destroyers:** believe **destroying this universe could send them home**. A major throughline.
+- These are working labels; the Destroyers especially still deserve a real name. [OPEN]
+
+## Throughline 1 — The Destroyers
+
+- Aregones trying to wreck the universe to get home. Always ticking, in every era.
+- Does any Returner or Destroyer ever succeed, even partly? [OPEN]
+
+## Throughline 2 — The Hunters
+
+- The **Crepundia**, a people who once worshipped an Aregone as a god. That Aregone (the Great Tester) treated them as experiments, judged them "flawed" and tried to wipe them out. The survivors later learned of the Destroyers too. Now they **hunt all Aregones to extinction**, and they don't separate good from bad. Tragic and dangerous.
+- **The Hunters and the Aregones start a war that rages for billions of years.**
+- The Hunters live across **many star systems** of Experiment #191. They developed **hyperspace travel** and enter inhabited worlds to hunt Aregones. There are a great many of them, on the scale of humanity across the Star Wars galaxy. They do not travel between universes.
+- Most Hunters know their people were **created as experiments**, and that knowledge feeds their hatred of Aregones.
+- In time the Hunters come to the Vey System, and it is "where a lot of them get confused on, hey, Aregones can be good": Veyron's gentle world contradicts their belief that every Aregone is a threat.
+
+## The Vise
+
+"Destroyers want to end everything. Hunters want to kill the only beings who could stop them — and can't tell friend from foe. The protagonist is crushed between the two."
 
 ---
 
-# LATER CANON
+# 6. The Full Timeline
 
-### THE WAR
-- **The Hunters and the Aregones ultimately start a WAR that rages for BILLIONS of years.**
-  - The war solves the billion-year-grudge question: war self-perpetuates grief — each
-    generation hates for its own dead; the Great Tester's betrayal only lit the fuse.
-  - The war's arithmetic has a built-in loser: Crepundia breed biologically (numbers,
-    renewable); Aregones must build each child across sleep-cycles, every death permanent +
-    burns irreplaceable knowledge. Given billions of years, Aregones lose BY DEFINITION —
-    no villain required. The protagonist is born into the losing end of an equation.
+Two calendars are in use: deep cosmic time (years after the Big Bang, "ABB", and Earth's geological ages), and the **Vey System's own dating** for Caelith. How the two line up is not settled. [OPEN]
 
-### THE SOLAR SYSTEM TRAP + EARTH ERAS
-- **The Trap:** The Hunters trapped Aregones in OUR solar system while they were astral
-  projecting — severed from their true bodies/cores, unable to return. They die as one
-  organism → forced to project into another organism in-system (mostly born as humans on
-  Earth). Reincarnation loop.
-- **Amnesia:** After many cycles of projection + being born as babies, they forget who they
-  are; the Hunters ALSO actively tried to erase their memories. ANY Aregone entering the
-  solar system meets the same fate — the trap persists.
-- **The trap outlived its makers:** the Hunters who built it are long dead.
-- **Year 2026:** ~50 Aregones stuck on Earth or Mars. Some "kinda remember." Some are humans
-  with special powers.
-- **Humans as broken antennas [canon rule]:** human biology categorically cannot manipulate
-  frequencies ("super bad or super weak antenna").
-- **The superhero mechanism:** Aregones who had human children via their projections — out
-  of love/care — FIX the children's biology a little (organ-level changes) → **an era of
-  superheroes by ~2089.**
-- **Population:** ~437 Aregones total in the universe as of this era (offspring made since
-  the original ~300).
+## Before #191 — the experiments
 
-### THE TRAP'S MECHANISM — ASHERWOOD [DRAFT name]
-- **A planet past Pluto** (name half-remembered — working name **Asherwood** [DRAFT,
-  confirm/rename]) on a long orbit that **enters our solar system every once in a while.**
-- On it sits **a big MECHANICAL AND MAGICAL machine** that (1) forces astral projection to
-  stay within the solar system and (2) makes Aregones FORGET — "kinda like being drugged."
-- **Reincarnation texture:** the trapped usually surface as historically important humans —
-  kings, queens, mathematicians, physicists. (Human history's impossible geniuses =
-  Aregones leaking through the amnesia.)
+- The Aregones' experiments in their home universe were a search for **endless energy**. What each of the earlier attempts produced, and whether they all made universes, is not set. [OPEN]
 
-### Correction (same evening): "Asherwood" was AUTOCORRECT, not a name
-- Candidates given to him: **Planet Nine** (hypothesized, Batygin & Brown 2016, unseen,
-  ~5-10 Earth masses, hundreds of AU), **Sedna** (real dwarf planet, ~11,000-yr orbit),
-  **Nibiru/Planet X** (the 3,600-year-return myth). My proposal: humans call it Nibiru,
-  astronomers call it Planet Nine, both unknowingly describing the machine's carrier;
-  3,600-yr passes brush history's golden ages. **AWAITING his pick — planet name is OPEN.**
+## Era 0 — The Arrival ("The Successful Failure")
 
-### PLANET NAME LOCKED + THE WARDENS
-- **The planet is NIBIRU** (locked; humans' myth-name — my earlier proposal that astronomers
-  in-story may call it Planet Nine stays available as flavor).
-- **There are Hunters ON Nibiru — keeping the machine in check for generations.**
-- [RECONCILIATION with earlier canon:] the trap's BUILDERS "have long since died" — the ones
-  on Nibiru now are a **warden LINEAGE**: Crepundians born on the rogue planet, never saw
-  their homeworld, tending their ancestors' revenge as inherited duty. Answers "who keeps
-  the grief alive": a birthright, not an institution. The wardens are prisoners of the
-  trap too.
+- In the older universe, about 300 Aregone **scientists** from several departments ran an experiment to make a black hole. It **worked**, and pulled them all in.
+- They emerged into our universe at its birth, stranded: three dimensions instead of four, no way home.
+- Ground state: grief for loved ones left behind, blame, no way back. The groupings form.
 
-### DEEP-TIME EARTH HISTORY + THE WARDEN ARCHIVE
-- **2089 cause LOCKED: the machine is DEGRADING** (chosen from orbit/maintenance/doubter).
-- **Machine predates the dinosaurs**; the trap "finally worked" during the dinosaur era →
-  **Aregones were forcibly reincarnated as DINOSAURS for a while.**
-- **The K-Pg asteroid (the one that killed the dinosaurs) was FROM THE HUNTERS** — a cull
-  of vessels to purge the incarnated Aregones.
-- **The Warden Archive:** Hunters possess recording technology — videos, pictures, plus
-  statues, texts, drawings, paintings — covering the wardens' place of living. History is
-  SHOWN to each generation with photographic precision.
-- [DRAFT theme note:] Nibiru carries TWO memory machines: one drugs gods into forgetting,
-  one engineers wardens into remembering. The future doubting-warden must defy the evidence
-  of every wall they grew up inside.
+## Era 1 — The Big Bang and the forming cosmos
 
-### THE PROTAGONIST'S TRAP ENTRY [MAJOR CANON]
-- **The protagonist started OUTSIDE the solar system, FOUND the machine on Nibiru, and the
-  Hunters caught him — stuck in the solar system.**
+- The universe expands fast; stars, galaxies and planets form. It is **mostly empty**: Aregones are scattered and rare, and every encounter is an event.
+- Aregones persist. Some keep to themselves, some go out and reveal themselves, some use made bodies (the John Carter model).
 
-## SINGLE-PLAYER GAME after LUMEN: the Hunters reach Caelith
-- ⇒ MAIN VILLAIN = the Hunter (a Crepundian) who killed the FIRST Aregone ever to die. Target on Caelith = an Aregone ("him" — who, is not revealed yet).
-- The villain's name: **DEICIDA** (Latin, "god-killer").
-- STORY SPAN: the game runs from a little BEFORE the Hunters arrive (at Vey) to Veyron's death — his FIRST death only. Deicida can't fully kill him: the MAIN CHARACTER slows Deicida down enough for Veyron to ESCAPE, and Veyron can later RECREATE himself. (Fits TWO LAYERS OF DEATH above: core destroyed ≠ final; only the echo killed by vibration is true death — so the hero buys time for the echo to flee.)
+## Era 2 — The first medieval magic era
+
+- On a planet that formed close to the Big Bang, intelligent beings arise. Aregones teach them vibration, which gives the first **mages**: medieval technology plus magic.
+
+## About 0.3–1.5 billion years ABB — The Betrayal (origin of the Hunters)
+
+The Great Tester's chosen people are among the first life in #191 (about 0.3–0.5 billion years after the Big Bang, the earliest life could plausibly arise). The worship lasts about 1 billion years; the genocide comes about 1.5 billion years ABB. By the protagonist's era this is ancient history, and the Hunters have had billions of years to grow.
+
+### The Great Tester (she; motherly traits)
+
+- The **first Aregone child ever made** inside Experiment #191. She is called "Great Tester" because she was the first test of whether Aregones could reproduce in this universe.
+- Her key discovery: children made inside #191 start weaker than children made in the home universe.
+- She grew into a normal part of Aregone society, then chose to teach an early intelligent species: the Crepundia.
+
+### Test One and the experiment subjects
+
+- The Great Tester named the Crepundia's home planet **Test One**. The name was hers, not theirs.
+- She made varied beings, kept what worked and modified them further. She treated them as **experimental subjects**, not as conscious people. She used supposed wrongdoing as an excuse to modify and dissect them, and her victims lived it as torture.
+- How this fits in time with the worship, the genocide and the abandonment is not set. [OPEN]
+
+### The worship (~1 billion years)
+
+- They treated her as their god; she was kind and generous at first.
+- She taught them vibration as magic. The species has elemental affinities: **dark, light, destruction, creation, death, life**.
+- Endless praise over an immense span bred **arrogance**.
+- Before her teaching, the Crepundia saw death as a release and a celebration. After it, they came to believe ordinary death means **destruction**. (What truly happens to ordinary souls is not decided.) [OPEN]
+
+### The question and the fall
+
+- Their finest mind (he) asks, out of pure curiosity: "Why are you our god? Why should you be?"
+- Arrogant, she coldly refuses: "I don't need to answer you." He's offended; he only asked to understand.
+- His wounded curiosity turns into a movement to find their own "why" and shun the god. A faction forms.
+- She tries to win them back. When the same man, now old, **spits in her face**, her pride snaps.
+
+### The genocide and abandonment
+
+- She slaughters **two-thirds of the planet**, sparing no age or gender, to "teach them a lesson".
+- Then she **abandons them for 300 years**.
+- In that time their grief hardens into **the Hunters**. They later learn the deeper horror: there are more of her kind, and some (the Destroyers) want to end all of #191.
+- So they hunt all Aregones to extinction, unable to tell good from bad.
+- "The tragedy cuts both ways: a species punished for thinking, and a god undone by praise. The Hunters are right to fear and wrong about whom to blame."
+
+## The first Aregone death — the first Hunter
+
+- The Hunters killed the Great Tester. Hers was the **first Aregone death** in history.
+- One particular Hunter did it. He began life with **zero open resonance channels**, an overlooked genetic mutation.
+- In secret, under the Great Tester's nose, he developed a way to **move his soul from body to body**. He didn't wait for natural death: sometimes he made or modified a new body to gain access to more roots.
+- He has lived more than **3,000 years** through successive bodies and developed about **four of the six channels**. Gaining the fourth around his 3,278th year is a provisional milestone. [DRAFT]
+- His name is **DEICIDA** (Latin, "god-killer"). Which four channels he holds is not chosen yet. [OPEN]
+- His body-transfer technique is related to how the later trap twists projection and reincarnation.
+- Exactly how he destroyed her core and then her echo is not yet designed. [OPEN]
+- **So far he is the only one with a way to kill a core.** No other Hunter has a core-killing technique or weapon. He is busy fighting free Aregones and cares less about captives who can't escape. He also opened, for selected Hunters, the channels used to maintain the trap.
+- The Hunters know Aregones die in two stages: core destruction can leave an echo, and destroying that echo is final death.
+
+## The Hunter–Aregone war (billions of years)
+
+- The Hunters and the Aregones fight a war that rages for billions of years.
+- Its phases, turning points and dates are not yet written. [OPEN]
+
+## The Vey System (Veyron's creation) — its own calendar
+
+Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith's own calendar starts; then **Caelith years (CY)**.
+
+- **Vey year 0:** Veyron, an Aregone of the Would-Be Gods, creates the star **Vey** first. Year 0 of the Vey System's own dating, not universal time.
+- Veyron was one of the **first Aregones to try making a whole planetary system**.
+- **About Vey year 100:** his very first planet, the inner world of the **insectoids** (he spent about a century getting the star right first).
+- **Between Vey years 100 and 1,000:** six more planets. Names and order: later. [OPEN]
+- **About Vey year 1,000:** **Caelith** is created, the **8th planet** Veyron made in the system, with its three moons.
+- **Early Caelith:** Veyron was big and grandiose, wanted worship and "ruled with an iron fist". After a while he realised that was weird and stepped back, and over time he became kinder and gentler.
+- **Caelith's first people** appear about **200,000 years** before the LUMEN era. Caelithian history runs on an Earth-like curve, only shorter (Earth: ~300,000 years of humans to 2026).
+- **About Vey year 180,000 = CY 1:** Caelithians start their first **writing**, and their calendar starts there, like our AD/BC.
+- **CY 18,376:** a major war between **most (not all)** of Caelith's countries. Lasted **3 years**.
+- **CY 19,036:** the **first all-Caelith war**, where every country picked a side (their first world war). Lasted **2 years**.
+- **The space age** (date not set [OPEN]): Caelith explores the dead moons **Ash and Cinder first**. **Verdai is explored last**, and it has **people**, with a different language and an entirely different culture: first contact.
+- **CY 19,279:** the **first Caelith–Verdai war**, a space war after first contact. Lasted **6 years**.
+- **CY 19,623:** the **second Caelith–Verdai war**. Lasted **4 years**.
+- **After the second Caelith–Verdai war:** the **Verdai exchange year** is created to keep the peace (see *Ages, life and school*). Its exact launch year is not set. [OPEN]
+- **CY 20,019 — The Lumen War:** a war over who would rule the city of Lumen. **Greg Arkwright**, then an independent tinkerer, **supplied the weapons** to John Voss's side, "and that's the reason why they won". Lasted **1.5 years**. The winner was **John Voss**, founder of **House Voss**.
+- **About CY 20,020, six months after the war was won:** Greg Arkwright formally **founds Aurelion**.
+- **CY 20,988:** **Abel Voss** is born.
+- **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five generations on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
+- **CY 21,184:** Lord Abel retires, aged 196, after 11 more years of rule.
+- **CY 21,189:** Abel dies, aged 201, five years into his retirement.
+- **About CY 22,500** (about 1,500 years after the present): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships. Exact year not set. [OPEN]
+- **After the Hunters arrive** (date not set [OPEN]): a **group of Hunters**, someone cunning among them, goes behind Veyron's back and **captures Veyron** for a while. He **escapes by himself**, without Caelith or Verdai ever knowing. Afterwards he **tells his people**, and Caelithians come to **hate any Hunter** who shows their face on Caelith.
+- Then **Caelith and Verdai unite** against the Hunters, and **Veyron goes out to try to destroy the Hunters**, or at least keep them away from Caelith.
+- Later still, Veyron will **probably** be one of the Aregones trapped in Earth's solar system.
+- The Lumen/Caelith story is set **before humans exist**, and Veyron is **not trapped yet**.
+- More wars are to be added (Caelith's own wars, more space wars); there will "probably be another" Caelith–Verdai war. [OPEN]
+
+## The Trap is built (Earth: before the dinosaurs)
+
+- The Hunters build a **mechanical-and-magical machine** on **Nibiru**, a planet beyond Pluto on a very long orbit.
+- The trap (1) **keeps astral projection inside the solar system**: an Aregone projecting here is cut off from their true body/core and can't return; and (2) **makes Aregones forget**, "kinda like being drugged".
+- The Hunters also actively tried to erase their memories.
+- **Any Aregone entering the solar system meets the same fate.** The trap persists.
+- The machine **predates the dinosaurs**.
+- The original builders are **long dead**. Generation after generation of Hunter **wardens** inherited the job of maintaining it (see *Nibiru*).
+
+## The dinosaur incarnations and the cull (ends 66 million years ago)
+
+- The trap "finally worked" during the dinosaur era: trapped Aregones, dying in one body, were forced to project into another. **Aregones were reincarnated as dinosaurs** for a while.
+- **The asteroid that killed the dinosaurs came from the Hunters**: a cull of the vessels, to purge the incarnated Aregones.
+- The cull failed, as every Hunter victory fails. Cores don't die when their vessel does, so the trapped Aregones slid into the surviving animals. The cull drove the gods into the line that led to **humanity**, the species that would later carry the Hunters' enemies. How this worked in evolutionary terms is not defined. [OPEN]
+
+## The human cycles (prehistory → present)
+
+- Trapped Aregones die as one being and are forced to project into another inside the system, **mostly born as humans on Earth**. A reincarnation loop.
+- After many cycles of projection and being born as babies, they **forget who they are**.
+- They usually surface as **historically important humans**: kings, queens, mathematicians, physicists. History's impossible geniuses are Aregones leaking through the amnesia.
+- Because the forgetting is drug-like, not absolute, **remembering is possible**; some cycles remember more than others.
+
+## The protagonist is caught (date not set)
+
+- **The protagonist started outside the solar system, found the machine on Nibiru, and was caught by the Hunters. They are now stuck in the solar system.**
+
+## 2026 — the present on Earth
+
+- About **50 Aregones** are stuck in the system, on **Earth or Mars**. Some "kinda remember". Some are humans with special powers.
+- The builders are long dead; only the warden lineage on Nibiru remains.
+- About **437 Aregones** exist universe-wide.
+
+## About 2089 — the superhero era
+
+- **Cause: the machine is degrading.**
+- Aregones who had human children through their projections, out of love and care, **fix their children's biology a little** (organ-level changes) so the children can carry power.
+- Result: **an era of superheroes by about 2089.**
+- How the wardens' ongoing ritual relates to the machine's decay is not worked out. [OPEN]
+
+## The story opens (the protagonist's era)
+
+- Generations after the Betrayal; the protagonist is 3rd or 4th generation. More eras will be added in between as the timeline grows.
 
 ---
 
-# THE LUMEN WORLD
-*Where the game takes place — part of the same universe.*
-- **Caelith** (a planet) and **Verdai** (its green moon) in the Vey system — home of the AI humanoids.
-- **LUMEN** — the city: a tall core of towers, its districts, sky interstates for flying cars, the tram and the waterfront.
-- **The Temple** — the great temple, with an element court for each power around it (earth, water & ice, fire), teaching statues and masters.
-- **Aurelion** — the name on the city's heart (Aurelion Square and its hall); the prototype laser pistol in the armory is Aurelion's first.
-- **Factions:** the **LUMEN Police**, the police **Air Unit** (officers allowed to fly with fire powers) and the **LUMEN Fire Guard**.
+# 7. Places and Species
+
+## The Crepundia (the Hunters)
+
+- Singular: **a Crepundian**. The people whose betrayal by the Great Tester created the Hunters.
+- **Build and biology:** bipedal humanoid **reptiles**, a broad species with many sub-species: snake-folk, lizard-folk, turtle-folk and more. Adapted to heat and humidity to an extreme degree.
+- **Homeworld: Test One**, the name the Great Tester gave it. Brutally hot and humid: hot desert and Amazon-style rainforest. **100°F (38°C) on a cold day.** It is not Earth. More of its lore is to come. [OPEN]
+- **Magic:** most Crepundians can use all six roots, but **water (Creation + Life) comes hard to many of them**; a desert people leans toward fire, stone and decay. Sub-species specialise in particular roots and blends.
+- **Technology:** recording technology (videos, pictures) plus statues, texts, drawings and paintings (see the Warden Archive). Hyperspace travel. They built the Nibiru machine. They come to the Vey System with a massive space dreadnought.
+- Still to define: the major sub-species and their specialties (including the wardens' species), and more of their culture before and after the genocide. [OPEN]
+
+## Nibiru (the trap world)
+
+- A **habitable planet** (not a moon) beyond Pluto, on a long orbit of **10,500 Earth years**. It comes no closer to the Sun than the dwarf planet **Sedna** does — far beyond Neptune; it never enters the inner solar system.
+- **The trap** has two parts:
+  - **The machine:** mechanical and magical, built before Earth's dinosaurs, and **degrading** in the modern eras.
+  - **The barrier:** selected wardens with their **Creation and Life channels** open sustain a **dome or bubble around the whole solar system** through coordinated chanting and group energy work. **Creation** forms the enclosure. **Life** dims the captives' vitality and their hold on who they are, which keeps their memories suppressed and the reincarnation loop turning.
+- Aregones can **enter**, but their vibrations **cannot pass back out**. (What else can or can't cross, such as ships, light or matter, is not defined.) [OPEN]
+- Its effects: captive projections can't return to their true cores; a dead vessel leads to another incarnation inside the system; memory suppression wears away their sense of self. The barrier does not mean their distant cores have been destroyed.
+- What the machine physically is, how it works with the ritual, and whether it can be found and disabled are open questions. [OPEN]
+
+### The wardens and the colony
+
+- **Hunters on Nibiru have kept the trap running for generations.** The builders are long dead; their descendants inherited the duty.
+- Nibiru has **one main colony**, a city and a few towns: children, families, shops, cooks, activities and all the other civilian roles. People visit, and some move there to live. Some children are raised to become wardens; most of the population are not active wardens.
+- The wardens keep the Aregones confined while the wider Hunters look for a way to eliminate them for good.
+
+### The Warden Archive
+
+- The Hunters' recordings (videos, pictures, statues, texts, drawings, paintings) cover the wardens' home. History, the war and the betrayal, is **shown** to each generation with photographic precision.
+
+## Earth and Mars
+
+- About 50 trapped Aregones are incarnated on **Earth or Mars** (2026).
+- Who or what is on Mars to be born into? [OPEN]
+- Humans are broken, weak antennas for vibration.
+
+## The Vey System
+
+- Named after its star **Vey**, which is named after its maker **Veyron**: "the Vey System" or "Vey's System", the way ours is the Solar System.
+- Veyron made the **entire system**: the star, the planets, the three moons.
+- It is **very far** from Earth.
+- At least **eight planets** (Caelith is the 8th Veyron made). The others hold only simpler animals and no intelligent life, except planet 1. Their names and order come later. [OPEN]
+- **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans, "almost a race of insects", adapted to heat.
+- Complex life exists only on planet 1 and on Caelith and its moon Verdai.
+
+### Vey (the star)
+
+- A sun **far off**, at about Jupiter's distance from our Sun (~5.2 AU).
+
+## Veyron (the maker)
+
+- An Aregone of the **Would-Be Gods**.
+- **Arc:** when he first made the world he was cold, controlling and grandiose. He **wanted worship** and "ruled with an iron fist". After a while he realised that was weird and stepped back, and over time he became **kinder and gentler**. By Lumen's era he is peaceful and forgiving.
+- He gave different peoples **heightened sensitivities** suited to particular powers.
+- He made the system and then just wanted to **see where it goes**. Caelith's people know of him, but he rarely visits now: he shows himself about **once a century**. Most Caelithians see him **once** in their lives; some twice.
+- He takes great interest in big events like **wars** but tries to stay out of them. He lets his creations work things out for themselves, hoping they **listen to his stories**, the teachings he left.
+- Captured by a group of Hunters, he escapes alone and tells his people; then he goes out to destroy the Hunters or keep them away from Caelith.
+- He will **probably** be one of the trapped later.
+- Do old Caelithians remember the iron-fist Veyron, and do they trust the gentle one? [OPEN]
+
+## Caelith (Lumen's planet)
+
+- **Caelith**, said "KAY-lith". Made by Veyron.
+- An **Earth-like planet with three moons**: two uninhabitable, one habitable.
+- **Size and gravity:** **1.8× Earth's radius** (about 11,470 km), with a **lighter core** and lighter surface material, so gravity is about **Earth's** (mean density about 3.06 g/cm³, about 1 g).
+- **A hot core:** Caelith's core is so hot it barely needs its sun. Its warmth comes from inside.
+- **Water** is exactly the same as Earth's.
+- **Not exactly Earth:** its people are a bit **futuristic**. Laser cannons and sound cannons already exist.
+- **Metals:** metal is what's completely different. Caelith's **native metals are all strong and light**. Earth-type metals (copper, iron…) exist only through a **process that weakens Caelith metal**, and nobody bothers unless they want those particular properties (conductivity, for example). Most other materials are much the same as Earth's.
+- **Skyrite:** the light, super-strong tower metal, "the metal that lets towers touch the sky". It is why Caelithians can build such tall towers (Aurelion: 1,035 m). Its exact numbers are not set. [OPEN]
+- **AI humanoids** exist on Caelith and on Verdai.
+- **Powers:** all of Caelith is **not** fire-affiliated. Solvane, Lumen's country, is predominantly fire; each other country and people leans toward its own elements (see *Powers in Lumen's world*).
+
+## The three moons
+
+All three are smaller than Caelith: large, medium and small.
+
+- **Verdai:** the **large**, **habitable** moon. "Green and alive".
+- **Ash:** the **medium** moon. Dead, uninhabitable.
+- **Cinder:** the **small** moon. Dead, uninhabitable.
+
+## Verdai and the Verdais
+
+- **People:** the **Verdais**.
+- **Culture:** almost the **total opposite** of Caelith's, yet similar. Caelith = big towers, construction, super-futuristic sci-fi. Verdai = futuristic but **relic-like**, almost like **elves**: they make their **homes inside the trees**, and their **technology is about as advanced** as Caelith's, just hidden in nature instead of towers. They love to be in nature.
+- They treat **plants as beings**, the way we treat a dog or a cow.
+- They have their own **language** and a culture entirely their own.
+- **Powers:** most commonly **earth, wind and web/climbing** (Spider-Man-style) powers; some Verdai peoples also have **fire, lightning and water**.
+- **History with Caelith:** they get along now, but there were wars (CY 19,279 and 19,623) and there will probably be another. They unite with Caelith against the Hunters after Veyron's capture.
+
+---
+
+# 8. LUMEN: The City and Its World
+
+![LUMEN](lore/lumen.jpg)
+
+## What LUMEN is
+
+- **LUMEN** is the city of the VR game. It is **canon in Experiment #191**.
+- The game is an **Experiment #191 sandbox set in Lumen**, starting in **CY 21,173**.
+- Lumen is in the country of **Solvane**, on the planet **Caelith**, in the **Vey System**.
+- **Lumen is the biggest city on Caelith.** The whole planet is a bit futuristic, and Lumen must be "pretty dang big".
+- **Look:** slightly futuristic, a "younger cyberpunk". **Flying cars exist but are rare**, for the rich.
+- Lumen's subway stays in Lumen.
+- Game districts so far: Lumen Avenue, The Spires, Glasshouse Heights (rich, with rooftop pads), Neon Market, Precinct Row, The Works, Waterfront, and a historic Old City quarter. Planned: a military district away from the city (ranges for artillery and tanks), a medical district, a university, a tech district, a lake and a nature park.
+
+## Solvane (Lumen's country)
+
+- **Solvane** is a **mostly fire-powered** nation.
+- How Solvane as a whole is governed, beyond Lumen, is not set. [OPEN]
+- **Money:** the official currency is the **Sol** (plural Sols). In everyday talk most people say **creds**.
+  - Sols are mostly **metal pieces**, no paper money; **different metals are different denominations**, like Earth's gold and silver.
+  - Caelith has its **own precious metals** for coins. They can be worked, but they're useless for building: mostly jewellery. They hold value, not utility. (Skyrite is structural, not a coin metal.) Their names are not chosen. [OPEN]
+  - Coin metals aren't really used for weapons, with one exception, still unnamed. [OPEN]
+  - **Gems and crystals** are another store of value.
+
+## Ages, life and school on Caelith
+
+- **Lifespan:** about **180–200 years**. 210 is very old ("on your deathbed at 210"); the oldest Caelithian on record reached **230**.
+- **The brain is fully developed at about 25; full adulthood (every right) comes at 35.** 25 brings the first big step, like our 18; 35 brings everything, like our 21. It is tied to when a Caelithian brain fully develops: their own biology, not a simple multiple of human ages.
+- Driving and drinking ages hang off these, but are not set. [OPEN]
+- **Alcohol** exists: fermented fruits and drinks. Caelith also has all kinds of **strange drugs**, with more still to be invented. [OPEN]
+- **School** works very differently, heavy on **apprenticeships and internships** ("work for a company but you're there to learn") across every field.
+  - Classroom school ends around **20**.
+  - **19→20: the exchange year.** You go **live on Verdai for a year**, to keep ties between the two worlds strong. It was created to **keep the peace** after the second Caelith–Verdai war.
+  - **20–25: five one-year internships**, each in a different field that **you choose**, so that at 25 you know what you want.
+  - **At 25:** choose specialised training (a **tech school**) or go straight into the **workforce**.
+  - **At 35:** full adulthood.
+
+## Powers in Lumen's world
+
+- Powers exist but are "nothing crazy". **Everyone can have elemental powers** (fire, water, earth, wind…).
+- Each Caelithian **race** has its own element(s), like Earth's ethnicities. Veyron gave different peoples heightened sensitivities; the potential is born in you, and you learn to use it.
+- In **Solvane** most people have **fire**.
+- Which country and people goes with which element is still to be defined. [OPEN]
+- Verdais: earth, wind, web/climb; some fire, lightning, water.
+
+### Gems and crystals (power amplifiers)
+
+- Certain gems and crystals are better at **running computers** (the crystal type sets the power), so the best are prized as both jewellery and technology.
+- Crystals can **store power**: an energy source. **Holding a charged crystal** while using your fire or other powers makes you **output more energy**. A power amplifier.
+- Different gem types hold different energy best: electricity, water, fire…
+- **Gems have tiers**, like battery capacity: a "**sapphire tier 1**" made to hold fire, for example. A gem can hold any energy, but its **matched element** gets **more output for less energy**. A tier 3 fire gem holds a lot of fire energy, and more of other elements than a lower tier does, but always works best with fire. Every gem has an **elemental affinity**.
+- **Staffs:** set a gem into a staff and play **wizard**: cast fireballs out of the staff using the **crystal's** energy, not your own. **Slam the staff** on the ground for an explosion that doesn't hurt you but **knocks back** everything around you and makes wind. The same works for every other element.
+- A crystal works held in your hand **or** carried in a pocket or pack (a smaller passive boost when carried). A sound plays when its energy runs out.
+- **Recharging:** (1) feed your own power in, which costs stamina (even a tier 1 takes your whole stamina bar to fill to 100%); or (2) find an element **charging station** out in the world, such as a fire-power station.
+
+### Rules of the air
+
+- Lumen has **flying rules**: a **flying licence**, and flight only at certain **altitudes**, in bands like the flying-car lanes.
+- A police **air unit** exists: officers allowed to fly with fire powers.
+- Whether the Lumen Police enforce the airspace and flying licences is not set. [OPEN]
+
+## House Voss (Lumen's rulers)
+
+- **House Voss** has ruled Lumen since the Lumen War (CY 20,019).
+- **John Voss:** the founder, who won the Lumen War.
+- **Lord Abel Voss:** today's ruler, about five generations on. Born CY 20,988; aged 185 when the sandbox begins.
+- **Title: Lord of Lumen.** Abel is addressed as **Lord Voss**, **Lord Abel** or **Lord Abel Voss**. (Lumen is not an independent country; it is part of Solvane.)
+- The rulers between John and Abel, and Abel's successor, are not named. [OPEN]
+- **John Voss and Greg Arkwright** were **not** childhood friends. They **knew of each other** (they came from the same village) and **used each other**: John Voss bought Greg Arkwright's weapons. A business alliance that **grew into friendship** as they got older.
+- The **top couple of floors of Lumen Hall** are where the Voss family lives, a penthouse under a walkable roof. [DRAFT]
+- House Voss is protected by the **Lumen Fire Guard**.
+
+## Lumen Hall — seat of House Voss
+
+- **Lumen Hall** is where the laws are made, near the centre of Lumen.
+- **Grand and huge:** tall, but **not as tall as Aurelion**. Its ground lobby is far bigger: about **4× the size of Aurelion's lobby**.
+- **Style:** the first lobby is grand and **more medieval-looking**. Lumen Hall must look different from every other (sci-fi) building in Lumen: the old seat of power of House Voss. The look is old and medieval; the function is modern government. **No throne room**.
+- **Hologram statues:** as you walk up to the entrance, **John Voss stands on your right** and the **current ruler** (Lord Abel Voss) **on your left**. The left statue changes with each new ruler.
+- A grand entrance with grand connecting walkways; a **front and a back** entrance, both grand and symmetrical.
+- A **gated compound with guard posts** for sentries.
+- Lumen Hall's skywalks are different from the city's regular skywalks, which are open-topped.
+- Law-enforcement stations and a police HQ are part of the civic centre.
+
+## The Lumen Fire Guard and the Lumen Police
+
+<table><tr>
+<td align="center"><img src="lore/emblem_lumen_police.png" width="180" alt="LUMEN POLICE shield crest"><br>Lumen Police</td>
+<td align="center"><img src="lore/emblem_air_unit.png" width="180" alt="LPD AIR UNIT"><br>LPD Air Unit</td>
+<td align="center"><img src="lore/emblem_fire_guard.png" width="180" alt="LUMEN FIRE GUARD blue-flame badge"><br>Lumen Fire Guard</td>
+</tr></table>
+
+- **Lumen Fire Guard:** a **CIA-like elite** that protects Lumen Hall and the Voss family. "LUMEN FIRE GUARD" on the chest; the only faction with a realistic emblem, a blue-flame badge.
+- **Lumen Police:** a shield-crest emblem, and a police **air unit** (hex + wings, "LPD", real flame) of officers allowed to fly with fire powers. Police flying cars carry serial numbers; a prisoner van and a SWAT truck may come.
+- AI military and AI civilians are part of the city's population.
+
+## Aurelion (the sound-and-light corporation)
+
+- **AURELION**, said aw-REL-ee-on (from Latin *aurum* / *Aurelius*, "golden").
+- **What it does:** Aurelion specialises in **sound and light technology**, including its weapons. Its **core business is entertainment**: theatres, stages, shows. Weapons are a side line that grew out of its sound and visual tech.
+- **Aurelion weapons** are sound and light ones: **sonic cannons**, **noise-cancelling** gear and fields, **laser guns**.
+- **Business to business:** Aurelion sells to **bigger companies**. Its visitors are clients like a film producer, someone building a new **venue for artists**, and **military buyers**.
+- **City businesses are Aurelion clients**: **Resonance Noodles** bought its holograms from Aurelion's **Light & Holography** division.
+- The high-tech, futuristic stuff in the game is **Aurelion's**: that's where the tech comes from in-world.
+- **History:** **Greg Arkwright**, a **tinkerer** who loved building technology and was really smart, sold weapons as an **independent** before and during the Lumen War and **armed John Voss's** side. That is why they won. He formally **founded Aurelion six months after the war** was won (about CY 20,020).
+- **The Arkwright dynasty** has run Aurelion for over 1,000 years. Today's president is **Selene Arkwright**.
+
+### Aurelion's four divisions
+
+- **Defense:** the sonic one (sonic cannons).
+- **Light & Holography:** every hologram in the city.
+- **Sound & Acoustics:** speakers, mixers, noise-cancelling fields.
+- **Stage & Shows:** theatres, arenas and roof shows, where it all began.
+
+### SONIC-1 "Quiet Thunder"
+
+- **SONIC-1** is Aurelion's sonic cannon, with a sight and a power cell. It stands in the Aurelion lobby display case as the lobby's centrepiece.
+- Tagline: **"Quiet Thunder — the Sound of Security"** (Defense Division).
+- The **power cell** is the gun's energy source, like a battery or magazine, and holds **10 charges**. Hold the trigger **1.5 seconds** to fully charge; on release it fires a sonic boom.
+
+### The Aurelion laser pistol
+
+- The game's laser pistol is **Aurelion's very first prototype** light gun. A **mass-production** model runs on the same cells, and the prototype and the production model are shown side by side.
+- It sounds "like a loud chirping bird".
+
+### The separate weapons corporation
+
+- A **separate weapons corporation** makes a broader range of **military weapons**, "the big big guns", including its own lasers. Some overlap with Aurelion's lasers is fine.
+- Its name and history are not set. [OPEN]
+
+### The Aurelion tower
+
+- The **tallest building in Lumen**: a **1,035 m** spire, about 25% taller than the Burj Khalifa, near the centre. A corporate lobby, a real elevator (a fast ride, not a teleport: "It's still measured. It's not instant."), a **roof EDM stage** and helipads where flying cars land. Possible thanks to Skyrite.
+- A meeting floor above the lobby for clients.
+- Other skyscrapers stand at 50–80% of Aurelion's height, taller toward the centre.
+
+## Lumen technology
+
+### Crystal computers
+
+- A computer's **core is a crystal**: its **size** and **what it's made of** decide its power. **One crystal = CPU + GPU combined.**
+- Everything mechanical (RAM, VRAM, Wi-Fi, Bluetooth) lives in a **mechanical box**, "almost like a motherboard", that the crystal sets into. The box is about **shoebox**-sized, the crystal about fist-sized; bigger server units sit deeper in the tower. Crystals come in a little case.
+- **Seating:** drop the crystal in and it **clicks** into place; little **pegs/probes** reach in and press against it "like heart-monitor electrodes on a person". Once it's accepted, the crystal **glows** softly and a **green light** shows on the box. The box has a visible fan, so it still reads as a computer.
+- **Monitors:** a rectangular hologram projector with a **black bar** under it (where the screen appears from) and a **glass keyboard**. The hologram screen is a **touchscreen**. Each monitor is paired one-to-one with its own computer.
+
+### Hard light and holograms
+
+- In Lumen **light can be solid**: your hand doesn't pass through a hologram screen or a glass keyboard.
+- **All billboards are holograms**; there are no physical billboards anywhere. Aurelion gets special high-end "looking glass" ones.
+
+### Energy cells and charging docks
+
+- Energy weapons run on **energy cells**. Charging docks show a hologram screen with the time until full.
+
+## Sport: Spleef
+
+- As football and baseball are the big stadium sports on Earth, **in Lumen the big stadium sport is Spleef**.
+- A futuristic **Olympic-style arena**: the spleef towers in the middle, stands all around.
+- How it plays: break the floor under everyone else; the last one standing wins. 5–10 stacked floors (more players, more floors), made of snow, ice (slippery), glass or wood. Shovel rounds or snowball rounds.
+- An idea for later: a stadium whose arena switches between Spleef, a movement game and soccer. [DRAFT]
+
+## City culture, businesses and music
+
+- **Resonance Noodles:** a restaurant with an "open late" sign and an "EAT HERE" hologram. Its holograms came from Aurelion's Light & Holography division.
+- **Music and DJs:** hologram billboards advertise music and DJ sets around the city ("so-and-so is DJing at this time"), and Spleef. There is a DJ stage on the Aurelion roof.
+- **Roads:** a different planet means similar but different rules. The road surface is **black but not asphalt**; road markings are **not white or yellow**; **traffic lights** have different colours, maybe a different shape, and different behaviour. The details are not set. [OPEN]
+- **Sky traffic:** 3D rules for flying cars (altitude layers by direction, corridors, approach and departure paths) are still to be written. [OPEN]
+
+## The builders in the lore
+
+- Iris is a canon character in Lumen's world.
+- Iris's sister **Wren** takes part in the war in the Vey System; **Iris** is in a different system with different Aregones. In the lore, **Wren and Iris meet**. How, and which system Iris is in, are not set. [OPEN]
+
+## The game tutorial
+
+- A future tutorial will **teach the lore** (Caelith, Vey, Solvane, Lumen, Veyron…) while showing how to play.
+
+---
+
+# 9. The Protagonist and Story Seeds
+
+## The protagonist
+
+- A **3rd or 4th generation Aregone**, born in this universe long after the Betrayal.
+- **Raised knowing the full history**, taught by their parents. A story of **carrying a burden, not discovering one**.
+- **Inherited a war they didn't start**: hunted for an ancestor's crime, while the real threat (the Destroyers) is among their own kind.
+- **Parents:** one **dead**, one **alive** when the story opens.
+  - The surviving parent is the living link to the deep lore, carrying ancestral guilt and fresh grief, raising a hunted child alone. Their tone (hardened? broken? preparing the child for war?) is not set. [OPEN]
+  - The lost parent is the driving wound, proof the threat is real and personal. Which parent died, how, and at whose hands is not set. [OPEN]
+- Descends from **the Parents**.
+- Knows they have gaps in first-generation knowledge; recovering lost mastery is a progression arc.
+- **Caught in the trap:** started outside the solar system, found the machine on Nibiru, and was caught by the Hunters.
+- **In a game, the protagonist's gender is chosen by the player.** Their name is not chosen. [OPEN]
+
+## Later games
+
+- The current game is the **Lumen sandbox** (from CY 21,173).
+- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story runs from a little before the Hunters arrive to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The protagonist's gender is chosen by the player.
+
+## Story seeds
+
+- Mortals rediscovering vibration on their own.
+- Mortals finding a way to break a core.
+- Dead or shattered worlds where "an Aregone slept here"; forcing an elder to overspend near a populated world; an elder choosing where to collapse.
+- Hunters confused by Veyron's gentle world: "Aregones can be good".
+- Caelith and Verdai, old rivals, united against the Hunters.
+- Wren and Iris meeting across systems.
+
+---
+
+# 10. Still Open
+
+Grouped by topic. These are waiting on answers; nothing here is canon yet.
+
+**The universe and the Aregones**
+- What Experiments #1–#190 each produced.
+- Real names for the groupings, especially the Destroyers.
+- The exact power-tier walls for mortals and Aregones.
+- Core senses: ranges, and how they can be blinded.
+- More named blends; the exact fire recipe; where wind, lightning and web sit on the Wheel; which recipes each people uses.
+- Does any Returner or Destroyer ever succeed, even partly?
+- Do the free Aregones outside Earth's solar system know about the trap? Have there been rescue attempts?
+- What happens to ordinary souls after death.
+
+**The Hunters, the war and the trap**
+- More about Test One; the Crepundian sub-species (including the wardens'); their culture before and after the genocide.
+- Deicida's four channels; how he killed the Great Tester's core and echo.
+- The billion-year war's phases and turning points.
+- What the trap physically is, how the machine and the ritual work together, and whether it can be found and disabled.
+- Who or what is on Mars to be born into.
+- How the Vey calendar lines up with Earth's.
+
+**The protagonist and the story**
+- The surviving parent's tone; which parent died, how, and to whom.
+- Whose point of view the story takes, across which eras; where the book opens.
+- The story's title; the protagonist's name.
+
+**The Vey System and Caelith**
+- Names and order of the other Vey planets, including the insectoid world.
+- How old Caelithians remember the early, iron-fist Veyron.
+- Skyrite's numbers.
+- Coin-metal names, and the one weapon exception.
+- Which countries and peoples have which elements.
+- Driving and drinking ages; Caelith's drugs.
+- Dates for the space age and first contact; more wars; the Hunters' arrival, Veyron's capture and his escape.
+
+**LUMEN**
+- House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
+- The separate weapons corporation's name and history.
+- Whether the Lumen Police enforce the airspace.
+- Caelith's road rules and sky-traffic rules.
+- How Wren and Iris meet.
