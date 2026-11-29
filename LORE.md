@@ -409,6 +409,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ## Nibiru (the trap world)
 
 - A **habitable planet** (not a moon) beyond Pluto, on a long orbit of **10,500 Earth years**. It comes no closer to the Sun than the dwarf planet **Sedna** does — far beyond Neptune; it never enters the inner solar system.
+- **Naturally frozen.** That far out the Sun is only a bright star. A **hot core** keeps some life alive near vents and under the ice, and a separate **Hunter-built climate engine** makes the surface habitable for the warden colony. Without it Nibiru freezes back to its natural state.
+- **Why it matters:** Nibiru is not the Hunters' homeworld (that is Test One). It is a **warden outpost**, made liveable on purpose because the barrier needs generations of wardens close by. For heat-adapted Crepundians it is a freezing exile, and the climate engine is their lifeline.
+- **A soft weak point:** the trap machine is hard to reach, but the climate engine is not. Stop it and the colony freezes and the chanting stops — at the cost of killing mostly civilians and children, not just wardens.
 - **The trap** has two parts:
   - **The machine:** mechanical and magical, built before Earth's dinosaurs, and **degrading** in the modern eras.
   - **The barrier:** selected wardens with their **Creation and Life channels** open sustain a **dome or bubble around the whole solar system** through coordinated chanting and group energy work. **Creation** forms the enclosure. **Life** dims the captives' vitality and their hold on who they are, which keeps their memories suppressed and the reincarnation loop turning.
@@ -482,6 +485,10 @@ All three are smaller than Caelith: large, medium and small.
 - **People:** the **Verdais**.
 - **Culture:** almost the **total opposite** of Caelith's, yet similar. Caelith = big towers, construction, super-futuristic sci-fi. Verdai = futuristic but **relic-like**, almost like **elves**: they make their **homes inside the trees**, and their **technology is about as advanced** as Caelith's, just hidden in nature instead of towers. They love to be in nature.
 - They treat **plants as beings**, the way we treat a dog or a cow.
+- **They don't build cities.** Like Eragon's elves, they live inside **gigantic trees** and vegetation homes. At night their light comes from **bioluminescent plants**, nothing as bright as torches or street lamps.
+- **Communication through the roots:** the Verdais send messages through the **root and fungal networks** of their forests using **earth powers**, and over short distances with **wind powers**. Both are vibration, so nothing leaks out as radio.
+- **Rune technology:** their advanced technology looks like **ancient runes**, vibration carved into fixed patterns that act locally.
+- **Why Caelith didn't know:** from Caelith, Verdai looks like an enormous ancient forest that glows faintly at night, which astronomers read as natural. A few noticed odd signs (heat patterns, a canopy too regular to be natural), but it stayed a fringe theory until explorers landed. First contact was a **vindication** for those few.
 - They have their own **language** and a culture entirely their own.
 - **Powers:** most commonly **earth, wind and web/climbing** (Spider-Man-style) powers; some Verdai peoples also have **fire, lightning and water**.
 - **History with Caelith:** they get along now, but there were wars (CY 19,279 and 19,623) and there will probably be another. They unite with Caelith against the Hunters after Veyron's capture.
