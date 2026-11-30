@@ -142,7 +142,7 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 
 - Physical beings can use vibration too. They are far weaker than Aregones, and for them it shows up as spellcasting and magic.
 - **The potential is inborn.** Beings are born with inherited **affinities**, but using and refining the power takes **learning and practice**. Over time a person can develop access beyond the affinity they were born with.
-- **Humans are broken antennas:** human biology cannot properly manipulate frequencies ("super bad or super weak antenna").
+- **Humans are broken antennas:** human biology is a very poor, very weak antenna for frequencies.
 
 ## Resonance channels
 
@@ -269,7 +269,7 @@ These are loose **tendencies** among the Aregones, not formal organisations: pos
 - **The Hunters and the Aregones start a war that rages for billions of years.**
 - The Hunters live across **many star systems** of Experiment #191. They developed **hyperspace travel** and enter inhabited worlds to hunt Aregones. There are a great many of them, on the scale of humanity across the Star Wars galaxy. They do not travel between universes.
 - Most Hunters know their people were **created as experiments**, and that knowledge feeds their hatred of Aregones.
-- In time the Hunters come to the Vey System, and it is "where a lot of them get confused on, hey, Aregones can be good": Veyron's gentle world contradicts their belief that every Aregone is a threat.
+- In time the Hunters come to the Vey System, and many of them are thrown into doubt there: Veyron's gentle world shows them that an Aregone can be good, contradicting their belief that every Aregone is a threat.
 
 ## The Vise
 
@@ -391,7 +391,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **About Vey year 100:** his very first planet, the inner world of the **insectoids** (he spent about a century getting the star right first).
 - **Between Vey years 100 and 1,000:** six more planets, Veyron's **test worlds**. Names and order: later. [OPEN]
 - **About Vey year 1,000:** **Caelith** is created, the **8th planet** Veyron made in the system, with its three moons.
-- **Early Caelith:** Veyron was big and grandiose, wanted worship and "ruled with an iron fist". After a while he realised that was weird and stepped back, and over time he became kinder and gentler.
+- **Early Caelith:** Veyron was grandiose, wanted worship and ruled with an iron fist. In time he saw how wrong that was and stepped back, and over time he became kinder and gentler.
 - **Caelith's first people** appear about **200,000 years** before the LUMEN era. Caelithian history runs on an Earth-like curve, only shorter (Earth: ~300,000 years of humans to 2026).
 - **About Vey year 180,000 = CY 1:** Caelithians start their first **writing**, and their calendar starts there, like our AD/BC.
 - **CY 18,376:** a major war between **most (not all)** of Caelith's countries. Lasted **3 years**.
@@ -401,7 +401,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 19,279:** the **first Caelith–Verdai war**, a space war after first contact. Lasted **6 years**.
 - **CY 19,623:** the **second Caelith–Verdai war**. Lasted **4 years**.
 - **After the second Caelith–Verdai war:** the **Verdai exchange year** is created to keep the peace (see *Ages, life and school*). Its exact launch year is not set. [OPEN]
-- **CY 20,019 — The Lumen War:** a war over who would rule the city of Lumen. **Greg Arkwright**, then an independent tinkerer, **supplied the weapons** to John Voss's side, "and that's the reason why they won". Lasted **1.5 years**. The winner was **John Voss**, founder of **House Voss**.
+- **CY 20,019 — The Lumen War:** a war over who would rule the city of Lumen. **Greg Arkwright**, then an independent tinkerer, **supplied the weapons** to John Voss's side, and that is why they won. Lasted **1.5 years**. The winner was **John Voss**, founder of **House Voss**.
 - **About CY 20,020, six months after the war was won:** Greg Arkwright formally **founds Aurelion**.
 - **CY 20,988:** **Abel Voss** is born.
 - **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five rulers on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
@@ -414,12 +414,12 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - Then **Caelith and Verdai unite** against the Hunters, and **Veyron goes out to try to destroy the Hunters**, or at least keep them away from Caelith.
 - Later still, Veyron will **probably** be one of the Aregones trapped in Earth's solar system.
 - The Lumen/Caelith story is set **before humans exist**, and Veyron is **not trapped yet**.
-- More wars are to be added (Caelith's own wars, more space wars); there will "probably be another" Caelith–Verdai war. [OPEN]
+- More wars are to be added (Caelith's own wars, more space wars); there will probably be another Caelith–Verdai war. [OPEN]
 
 ## The Trap is built (Earth: before the dinosaurs)
 
 - The Hunters build a **mechanical-and-magical machine** on **Nibiru**, a planet beyond Pluto on a very long orbit.
-- The trap (1) **keeps astral projection inside the solar system**: an Aregone projecting here is cut off from their true body/core and can't return; and (2) **makes Aregones forget**, "kinda like being drugged".
+- The trap (1) **keeps astral projection inside the solar system**: an Aregone projecting here is cut off from their true body/core and can't return; and (2) **makes Aregones forget**, as if they were drugged.
 - The Hunters also actively tried to erase their memories.
 - **Any Aregone entering the solar system meets the same fate.** The trap persists.
 - **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are.
@@ -430,7 +430,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 ## The dinosaur incarnations and the cull (ends 66 million years ago)
 
-- The trap "finally worked" during the dinosaur era: trapped Aregones, dying in one body, were forced to project into another. **Aregones were reincarnated as dinosaurs** for a while.
+- The trap first took full effect during the dinosaur era: trapped Aregones, dying in one body, were forced to project into another. **Aregones were reincarnated as dinosaurs** for a while.
 - **The asteroid that killed the dinosaurs came from the Hunters**: a cull of the vessels, to purge the incarnated Aregones.
 - The cull failed, as every Hunter victory fails. Cores don't die when their vessel does, so the trapped Aregones slid into the surviving animals. The cull drove the gods into the line that led to **humanity**, the species that would later carry the Hunters' enemies. How this worked in evolutionary terms is not defined. [OPEN]
 
@@ -443,7 +443,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 ## 2026 — the present on Earth
 
-- About **50 Aregones** are stuck in the system, on **Earth**. Some "kinda remember". Some are humans with special powers.
+- About **50 Aregones** are stuck in the system, on **Earth**. Some half-remember who they are. Some are humans with special powers.
 - The builders are long dead; only the warden lineage on Nibiru remains.
 - About **437 Aregones** exist universe-wide.
 
@@ -524,7 +524,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - Veyron made the **entire system**: the star, the planets, the three moons.
 - It is **very far** from Earth.
 - At least **eight planets** (Caelith is the 8th Veyron made). Planets 2 to 7 are Veyron's **test worlds**: lifeless wastelands with nothing much of interest, like most of the planets in our own solar system. Only three of Veyron's worlds actually worked: **the first one (the insectoid world), Caelith, and Caelith's moon Verdai**. Among them are a **gas giant orbiting beyond Caelith** and a **couple of dead planets** where Veyron's experiments failed. (The order Veyron made the planets in is not the same as their order out from Vey.) Their names and order come later. [OPEN]
-- **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans, "almost a race of insects", adapted to heat. The insectoids **also worship Veyron**.
+- **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans: an insect-like race adapted to heat. The insectoids **also worship Veyron**.
 - Complex life exists only on planet 1 and on Caelith and its moon Verdai.
 
 ### Vey (the star)
@@ -534,7 +534,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ## Veyron (the maker)
 
 - An Aregone of the **Would-Be Gods**.
-- **Arc:** when he first made the world he was cold, controlling and grandiose. He **wanted worship** and "ruled with an iron fist". After a while he realised that was weird and stepped back, and over time he became **kinder and gentler**. By Lumen's era he is peaceful and forgiving.
+- **Arc:** when he first made the world he was cold, controlling and grandiose. He **wanted worship** and ruled with an iron fist. In time he saw how wrong that was and stepped back, and over time he became **kinder and gentler**. By Lumen's era he is peaceful and forgiving.
 - He gave different peoples **heightened sensitivities** suited to particular powers.
 - He made the system and then just wanted to **see where it goes**. Caelith's people know of him, but he rarely visits now: he shows himself about **once a century**. Most Caelithians see him **once** in their lives; some twice.
 - He takes great interest in big events like **wars** but tries to stay out of them. He lets his creations work things out for themselves, hoping they **listen to his stories**, the teachings he left.
@@ -606,8 +606,8 @@ All three are smaller than Caelith: large, medium and small.
 - **LUMEN** is the city of the VR game. It is **canon in Experiment #191**.
 - The game is an **Experiment #191 sandbox set in Lumen**, starting in **CY 21,173**.
 - Lumen is in the country of **Solvane**, on the planet **Caelith**, in the **Vey System**.
-- **Lumen is the biggest city on Caelith.** The whole planet is a bit futuristic, and Lumen must be "pretty dang big".
-- **Look:** slightly futuristic, a "younger cyberpunk". **Flying cars exist but are rare**, for the rich.
+- **Lumen is the biggest city on Caelith.** The whole planet is a bit futuristic, and Lumen is enormous.
+- **Look:** slightly futuristic, a young, early cyberpunk. **Flying cars exist but are rare**, for the rich.
 - Lumen's subway stays in Lumen.
 - Game districts so far: Lumen Avenue, The Spires, Glasshouse Heights (rich, with rooftop pads), Neon Market, Precinct Row, The Works, Waterfront, and a historic Old City quarter. Planned: a military district away from the city (ranges for artillery and tanks), a medical district, a university, a tech district, a lake and a nature park.
 
@@ -623,11 +623,11 @@ All three are smaller than Caelith: large, medium and small.
 
 ## Ages, life and school on Caelith
 
-- **Lifespan:** about **180–200 years**. 210 is very old ("on your deathbed at 210"); the oldest Caelithian on record reached **230**.
+- **Lifespan:** about **180–200 years**. 210 is very old, near the end of life; the oldest Caelithian on record reached **230**.
 - **The brain is fully developed at about 25; full adulthood (every right) comes at 35.** 25 brings the first big step, like our 18; 35 brings everything, like our 21. It is tied to when a Caelithian brain fully develops: their own biology, not a simple multiple of human ages.
 - Driving and drinking ages hang off these, but are not set. [OPEN]
 - **Alcohol** exists: fermented fruits and drinks. Caelith also has all kinds of **strange drugs**, with more still to be invented. [OPEN]
-- **School** works very differently, heavy on **apprenticeships and internships** ("work for a company but you're there to learn") across every field.
+- **School** works very differently, heavy on **apprenticeships and internships** (working at a company, but there to learn) across every field.
   - Classroom school ends around **20**.
   - **19→20: the exchange year.** You go **live on Verdai for a year**, to keep ties between the two worlds strong. It was created to **keep the peace** after the second Caelith–Verdai war.
   - **20–25: five one-year internships**, each in a different field that **you choose**, so that at 25 you know what you want.
@@ -636,7 +636,7 @@ All three are smaller than Caelith: large, medium and small.
 
 ## Powers in Lumen's world
 
-- Powers exist but are "nothing crazy". **Everyone can have elemental powers** (fire, water, earth, wind…).
+- Powers exist but are modest. **Everyone can have elemental powers** (fire, water, earth, wind…).
 - Each Caelithian **race** has its own element(s), like Earth's ethnicities. Veyron gave different peoples heightened sensitivities; the potential is born in you, and you learn to use it.
 - In **Solvane** most people have **fire**.
 - Which country and people goes with which element is still to be defined. [OPEN]
@@ -719,7 +719,7 @@ All three are smaller than Caelith: large, medium and small.
 ### The Aurelion laser pistol
 
 - The game's laser pistol is **Aurelion's very first prototype** light gun. A **mass-production** model runs on the same cells, and the prototype and the production model are shown side by side.
-- It sounds "like a loud chirping bird".
+- It sounds like a loud, chirping bird.
 
 ### The separate weapons corporation
 
@@ -730,7 +730,7 @@ All three are smaller than Caelith: large, medium and small.
 
 ### The Aurelion tower
 
-- The **tallest building in Lumen**: a **1,035 m** spire, about 25% taller than the Burj Khalifa, near the centre. A corporate lobby, a real elevator (a fast ride, not a teleport: "It's still measured. It's not instant."), a **roof EDM stage** and helipads where flying cars land. Possible thanks to Skyrite.
+- The **tallest building in Lumen**: a **1,035 m** spire, about 25% taller than the Burj Khalifa, near the centre. A corporate lobby, a real elevator (a fast ride, not a teleport: it still takes measured time), a **roof EDM stage** and helipads where flying cars land. Possible thanks to Skyrite.
 - A meeting floor above the lobby for clients.
 - Other skyscrapers stand at 50–80% of Aurelion's height, taller toward the centre.
 
@@ -739,7 +739,7 @@ All three are smaller than Caelith: large, medium and small.
 ### Crystal computers
 
 - A computer's **core is a crystal**: its **size** and **what it's made of** decide its power. **One crystal = CPU + GPU combined.**
-- Everything mechanical (RAM, VRAM, Wi-Fi, Bluetooth) lives in a **mechanical box**, "almost like a motherboard", that the crystal sets into. The box is about **shoebox**-sized, the crystal about fist-sized; bigger server units sit deeper in the tower. Crystals come in a little case.
+- Everything mechanical (RAM, VRAM, Wi-Fi, Bluetooth) lives in a **mechanical box**, much like a motherboard, that the crystal sets into. The box is about **shoebox**-sized, the crystal about fist-sized; bigger server units sit deeper in the tower. Crystals come in a little case.
 - **Seating:** drop the crystal in and it **clicks** into place; little **pegs/probes** reach in and press against it "like heart-monitor electrodes on a person". Once it's accepted, the crystal **glows** softly and a **green light** shows on the box. The box has a visible fan, so it still reads as a computer.
 - **Monitors:** a rectangular hologram projector with a **black bar** under it (where the screen appears from) and a **glass keyboard**. The hologram screen is a **touchscreen**. Each monitor is paired one-to-one with its own computer.
 
@@ -762,7 +762,7 @@ All three are smaller than Caelith: large, medium and small.
 ## City culture, businesses and music
 
 - **Resonance Noodles:** a restaurant with an "open late" sign and an "EAT HERE" hologram. Its holograms came from Aurelion's Light & Holography division.
-- **Music and DJs:** hologram billboards advertise music and DJ sets around the city ("so-and-so is DJing at this time"), and Spleef. There is a DJ stage on the Aurelion roof.
+- **Music and DJs:** hologram billboards advertise music and DJ sets around the city (who is DJing, and when), and Spleef. There is a DJ stage on the Aurelion roof.
 - **Roads:** a different planet means similar but different rules. The road surface is **black but not asphalt**; road markings are **not white or yellow**; **traffic lights** have different colours, maybe a different shape, and different behaviour. The details are not set. [OPEN]
 - **Sky traffic:** 3D rules for flying cars (altitude layers by direction, corridors, approach and departure paths) are still to be written. [OPEN]
 
