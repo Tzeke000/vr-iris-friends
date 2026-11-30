@@ -424,7 +424,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Any Aregone entering the solar system meets the same fate.** The trap persists.
 - **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are.
 - **They find out within a couple of years of the trap being built.** Some of the trapped Aregones had partners outside the solar system. When their partners vanished, those left behind went searching, and their search uncovered the trap.
-- **There are plenty of rescue attempts**, going on for ages without success. Eventually someone does get into the trap, but only **far in humanity's future**. Who, and how, is not set. [OPEN]
+- **There are plenty of rescue attempts**, going on for ages without success. Eventually someone does get into the trap, but only **far in humanity's future**: **the protagonist**, who reaches the machine on Nibiru (see *The protagonist is caught*). Exactly how is not set. [OPEN]
 - The machine **predates the dinosaurs**.
 - The original builders are **long dead**. Generation after generation of Hunter **wardens** inherited the job of maintaining it (see *Nibiru*).
 
@@ -441,7 +441,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - They usually surface as **historically important humans**: kings, queens, mathematicians, physicists. History's impossible geniuses are Aregones leaking through the amnesia.
 - Because the forgetting is drug-like, not absolute, **remembering is possible**; some cycles remember more than others.
 
-## The protagonist is caught (date not set)
+## The protagonist is caught (far in humanity's future)
 
 - **The protagonist started outside the solar system, found the machine on Nibiru, and was caught by the Hunters. They are now stuck in the solar system.**
 
@@ -808,7 +808,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 **The universe and the Aregones**
 - More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
-- Who finally gets into the trap in humanity's far future, and how.
+- How exactly the protagonist gets into the trap, and in what year.
 
 **The Hunters, the war and the trap**
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
