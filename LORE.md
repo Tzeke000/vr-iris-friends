@@ -514,7 +514,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - Veyron made the **entire system**: the star, the planets, the three moons.
 - It is **very far** from Earth.
 - At least **eight planets** (Caelith is the 8th Veyron made). Planets 2 to 7 are Veyron's **test worlds**: lifeless wastelands with nothing much of interest, like most of the planets in our own solar system. Only three of Veyron's worlds actually worked: **the first one (the insectoid world), Caelith, and Caelith's moon Verdai**. Among them are a **gas giant orbiting beyond Caelith** and a **couple of dead planets** where Veyron's experiments failed. (The order Veyron made the planets in is not the same as their order out from Vey.) Their names and order come later. [OPEN]
-- **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans, "almost a race of insects", adapted to heat.
+- **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans, "almost a race of insects", adapted to heat. The insectoids **also worship Veyron**.
 - Complex life exists only on planet 1 and on Caelith and its moon Verdai.
 
 ### Vey (the star)
