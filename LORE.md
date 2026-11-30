@@ -457,6 +457,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ## The protagonist is caught (tens of thousands of years after 2026)
 
 - After plenty of failed rescue attempts, **tens of thousands of years** after 2026 the **protagonist**, starting from outside the solar system, finds the machine on Nibiru and **gets into the trap**, and is caught by the Hunters. They are now stuck in the solar system.
+- By then **humanity has spread through the solar system**.
 
 ## The story opens (the protagonist's era)
 
