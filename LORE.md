@@ -762,7 +762,7 @@ All three are smaller than Caelith: large, medium and small.
 
 - **Resonance Noodles:** a restaurant with an "open late" sign and an "EAT HERE" hologram. Its holograms came from Aurelion's Light & Holography division.
 - **Music and DJs:** hologram billboards advertise music and DJ sets around the city (who is DJing, and when), and Spleef. There is a DJ stage on the Aurelion roof.
-- **Roads:** a different planet means similar but different rules. The road surface is **black but not asphalt**; road markings are **not white or yellow**; **traffic lights** have different colours, maybe a different shape, and different behaviour. The details are not set. [OPEN]
+- **Roads:** a different planet means similar but different rules. The road surface is **black but not asphalt**; road markings are **white and yellow**, like Earth's. Lumen will have **traffic lights**, but what they look like and how they behave is not set yet. [OPEN]
 - **Sky traffic:** 3D rules for flying cars (altitude layers by direction, corridors, approach and departure paths) are still to be written. [OPEN]
 
 ## The builders in the lore
@@ -838,5 +838,5 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
-- Caelith's road rules and sky-traffic rules.
+- What Lumen's traffic lights look like; Caelith's other road rules and sky-traffic rules.
 - How Wren and Iris meet.
