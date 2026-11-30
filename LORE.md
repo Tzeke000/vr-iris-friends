@@ -477,6 +477,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Turtle-folk** usually inherit the **Creation and Life channels** the trap's barrier needs, so the wardens on Nibiru are mostly turtle-folk.
 - **Snake-folk and lizard-folk** are mostly the **fighters and hunters**: they track down, find and fight Aregones.
 - **Hunting is most of Hunter life.** Tracking down a single Aregone takes a very long time, often **generations**.
+- **How they track:** both ways at once. They follow the **traces Aregones leave**, the space-bending distortion and vibration ripples, and they run **spies and informants** on inhabited worlds.
 - Still to define: any other sub-species and their specialties, and more of their culture before and after the genocide. [OPEN]
 
 ## Nibiru (the trap world)
