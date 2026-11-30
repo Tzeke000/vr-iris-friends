@@ -503,7 +503,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ### The wardens and the colony
 
 - **Hunters on Nibiru have kept the trap running for generations.** The builders are long dead; their descendants inherited the duty.
-- Nibiru has **one main colony**, a city and a few towns: children, families, shops, cooks, activities and all the other civilian roles. People visit, and some move there to live. Some children are raised to become wardens; most of the population are not active wardens. The wardens are mostly **turtle-folk**, the sub-species that usually inherits the Creation and Life channels the barrier needs.
+- Nibiru has **one main colony**, a city and a few towns: children, families, shops, cooks, activities and all the other civilian roles. People visit, and some move there to live. Some children are raised to become wardens; most of the population are not active wardens. **Most of the colony lives in underground facilities**, but there are plenty of facilities on the surface too, kept warm with power drawn from the planet's **hot vents**. For the wardens themselves, **daily life is essentially being a battery**: their days are spent pouring their vibration into the trap temple to keep it charged. It is a **monotonous, simple life**. Anyone born with the right powers is **taken immediately to train**, to strengthen those powers so they can keep feeding the battery. The wardens are mostly **turtle-folk**, the sub-species that usually inherits the Creation and Life channels the barrier needs.
 - The wardens keep the Aregones confined while the wider Hunters look for a way to eliminate them for good.
 
 ### The Warden Archive
