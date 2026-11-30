@@ -723,7 +723,7 @@ All three are smaller than Caelith: large, medium and small.
 
 ### The separate weapons corporation
 
-- A **separate weapons corporation** makes a broader range of **military weapons**, "the big big guns", including its own lasers. Some overlap with Aurelion's lasers is fine.
+- A **separate weapons corporation** makes a broader range of **heavy military weapons**, including its own lasers. Some overlap with Aurelion's lasers is fine.
 - Its name and history are not set. [OPEN]
 
 ### The Aurelion tower
