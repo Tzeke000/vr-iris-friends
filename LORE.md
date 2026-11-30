@@ -750,6 +750,7 @@ All three are smaller than Caelith: large, medium and small.
 
 ## The protagonist
 
+- The **overall protagonist of the whole Experiment #191 universe**. (The Caelithian hero of the Vey story game is a separate character.)
 - A **3rd or 4th generation Aregone**, born in this universe long after the Betrayal.
 - **Raised knowing the full history**, taught by their parents. A story of **carrying a burden, not discovering one**.
 - **Inherited a war they didn't start**: hunted for an ancestor's crime, while the real threat (the Destroyers) is among their own kind.
@@ -764,7 +765,7 @@ All three are smaller than Caelith: large, medium and small.
 ## Later games
 
 - The current game is the **Lumen sandbox** (from CY 21,173).
-- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story starts **two to three years before the Hunters arrive** (about CY 22,510–22,511) and runs to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The main character is **a Caelithian**, and their gender is chosen by the player.
+- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story starts **two to three years before the Hunters arrive** (about CY 22,510–22,511) and runs to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The main character is **a Caelithian**, a separate character from the overall Aregone protagonist, and their gender is chosen by the player.
 
 ## Story seeds
 
