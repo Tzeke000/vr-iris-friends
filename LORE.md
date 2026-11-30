@@ -542,12 +542,16 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - An **Earth-like planet with three moons**: two uninhabitable, one habitable.
 - **Size and gravity:** **1.8× Earth's radius** (about 11,470 km), with a **lighter core** and lighter surface material, so gravity is about **Earth's** (mean density about 3.06 g/cm³, about 1 g).
 - **Continents:** Caelith has about **3.2× Earth's surface area**, about **28% of it land** (Earth: 29%), split into **11 continents** of roughly 20–75 million km² each (Asia is about 44). The chosen shapes are map layout #92139 at 28% land.
+![Map of Caelith: eleven continents, with Lumen in Solvane on Pyrrhea](lore/caelith_map.jpg)
+
+*Map of Caelith (layout #92139, 28% land). **Lumen**, in the country of **Solvane**, sits on the east coast of **Pyrrhea**.*
+
 - **The eleven continents** (numbered as on the map, north-west to south-east):
   1. **Morvane** (~33M km²), in the north-west
   2. **Sylvara** (~33M km²), near the equator
   3. **Aurenne** (~74M km²), the largest continent
   4. **Celestra** (~58M km²), in the north
-  5. **Pyrrhea** (~43M km²), warm and fiery: home of **Solvane** and the city of **Lumen**
+  5. **Pyrrhea** (~43M km²), warm and fiery: home of **Solvane** and the city of **Lumen**, on its east coast
   6. **Ostrelle** (~31M km²), in the north
   7. **Veyhold** (~56M km²)
   8. **Thalessa** (~27M km²), an equatorial land of seas and coasts
