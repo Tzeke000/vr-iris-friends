@@ -116,7 +116,7 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 
 - Aregones sense **possible futures**: futures that can still be prevented, never a guaranteed fate.
 - In their home universe an Aregone might sense a possible death about **a year** ahead. In Experiment #191 the warning might be only **three to five seconds**. (These are examples, not fixed ranges.)
-- Their perception of both past and future is impaired here. How they sense the past is not defined. [OPEN]
+- Their perception of both past and future is impaired here. **They sense the past by reading old vibrations** left behind in objects and places, like echoes soaked into stone. Here in #191 those traces are fainter and harder to read than they were at home.
 
 ## Senses
 
