@@ -277,7 +277,21 @@ These are loose **tendencies** among the Aregones, not formal organisations: pos
 
 # 6. The Full Timeline
 
-Two calendars are in use: deep cosmic time (years after the Big Bang, "ABB", and Earth's geological ages), and the **Vey System's own dating** for Caelith. How the two line up is not settled. [OPEN]
+Two calendars are in use: deep cosmic time (years after the Big Bang, "ABB", and Earth's geological ages), and the **Vey System's own dating** for Caelith. How they line up:
+
+- **Veyron makes the star Vey about 8 billion years after the Big Bang** (Vey year 0 ≈ 8.0 billion ABB). Caelith is a much **older** world than Earth.
+- One Caelith year is counted as one Earth year.
+
+| Event | Years after the Big Bang | Caelith calendar |
+|---|---|---|
+| Veyron makes Vey | ~8.0 billion | Vey year 0 |
+| Caelith's calendar begins | ~8.00018 billion | CY 1 |
+| The LUMEN era | ~8.0002 billion | CY 21,173 |
+| Earth forms | ~9.26 billion | CY ~1.26 billion |
+| The first humans | ~13.7997 billion | CY ~5.7995 billion |
+| AD 2026 on Earth | ~13.8 billion | CY ~5.7998 billion |
+
+- So the LUMEN era is about **5.8 billion years** before 2026, and the Hunter–Aregone war is already about **6.5 billion years** old when it begins.
 
 ## Before #191 — the experiments
 
@@ -775,7 +789,6 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
 - Whether the trap temple itself can be disabled.
-- How the Vey calendar lines up with Earth's.
 
 **The protagonist and the story**
 - The surviving parent's tone; which parent died, how, and to whom.
