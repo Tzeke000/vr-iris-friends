@@ -475,7 +475,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Magic:** most Crepundians can use all ten roots, but **water (Creation + Life) comes hard to many of them**; a desert people leans toward fire, stone and decay. Sub-species specialise in particular roots and blends.
 - **Technology:** recording technology (videos, pictures) plus statues, texts, drawings and paintings (see the Warden Archive). Hyperspace travel. They built the Nibiru machine. They come to the Vey System with a massive space dreadnought.
 - **Turtle-folk** usually inherit the **Creation and Life channels** the trap's barrier needs, so the wardens on Nibiru are mostly turtle-folk.
-- Still to define: the other major sub-species and their specialties, and more of their culture before and after the genocide. [OPEN]
+- **Snake-folk and lizard-folk** are mostly the **fighters and hunters**: they track down, find and fight Aregones.
+- **Hunting is most of Hunter life.** Tracking down a single Aregone takes a very long time, often **generations**.
+- Still to define: any other sub-species and their specialties, and more of their culture before and after the genocide. [OPEN]
 
 ## Nibiru (the trap world)
 
@@ -814,7 +816,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - How exactly the protagonist gets into the trap.
 
 **The Hunters, the war and the trap**
-- More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
+- More about Test One; any other Crepundian sub-species; their culture before and after the genocide.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
 - Whether the trap temple itself can be disabled.
