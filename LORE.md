@@ -537,7 +537,8 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Caelith**, said "KAY-lith". Made by Veyron.
 - An **Earth-like planet with three moons**: two uninhabitable, one habitable.
 - **Size and gravity:** **1.8× Earth's radius** (about 11,470 km), with a **lighter core** and lighter surface material, so gravity is about **Earth's** (mean density about 3.06 g/cm³, about 1 g).
-- **Continents:** Caelith has about **3.2× Earth's surface area** and **11 continents**. Their names, and which countries sit on which, are not set. [OPEN]
+- **Continents:** Caelith has about **3.2× Earth's surface area** and **11 continents**, each roughly the size of Asia.
+- **Countries:** **238 countries** across those continents. Their names, and which sit on which continent, are not set. [OPEN]
 - **A hot core:** Caelith's core is so hot it barely needs its sun. Its warmth comes from inside.
 - **Water** is exactly the same as Earth's.
 - **Not exactly Earth:** its people are a bit **futuristic**. Laser cannons and sound cannons already exist.
