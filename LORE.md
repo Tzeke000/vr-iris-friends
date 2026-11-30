@@ -724,7 +724,9 @@ All three are smaller than Caelith: large, medium and small.
 ### The separate weapons corporation
 
 - A **separate weapons corporation** makes a broader range of **heavy military weapons**, including its own lasers. Some overlap with Aurelion's lasers is fine.
-- Its name and history are not set. [OPEN]
+- **It is part of the government.** Aurelion was never really meant to make weapons; it was meant to make tech. So **House Voss paid for people to build military tech** for them, and that became this corporation.
+- **Not rivals:** Aurelion and the government weapons maker are more like **partners from a distance**.
+- Its name is not set. [OPEN]
 
 ### The Aurelion tower
 
@@ -837,7 +839,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
-- The separate weapons corporation's name and history.
+- The government weapons corporation's name.
 - Whether the Lumen Police enforce the airspace.
 - Caelith's road rules and sky-traffic rules.
 - How Wren and Iris meet.
