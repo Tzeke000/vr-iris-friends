@@ -387,7 +387,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Vey year 0:** Veyron, an Aregone of the Would-Be Gods, creates the star **Vey** first. Year 0 of the Vey System's own dating, not universal time.
 - Veyron was one of the **first Aregones to try making a whole planetary system**.
 - **About Vey year 100:** his very first planet, the inner world of the **insectoids** (he spent about a century getting the star right first).
-- **Between Vey years 100 and 1,000:** six more planets. Names and order: later. [OPEN]
+- **Between Vey years 100 and 1,000:** six more planets, Veyron's **test worlds**. Names and order: later. [OPEN]
 - **About Vey year 1,000:** **Caelith** is created, the **8th planet** Veyron made in the system, with its three moons.
 - **Early Caelith:** Veyron was big and grandiose, wanted worship and "ruled with an iron fist". After a while he realised that was weird and stepped back, and over time he became kinder and gentler.
 - **Caelith's first people** appear about **200,000 years** before the LUMEN era. Caelithian history runs on an Earth-like curve, only shorter (Earth: ~300,000 years of humans to 2026).
@@ -513,7 +513,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - Named after its star **Vey**, which is named after its maker **Veyron**: "the Vey System" or "Vey's System", the way ours is the Solar System.
 - Veyron made the **entire system**: the star, the planets, the three moons.
 - It is **very far** from Earth.
-- At least **eight planets** (Caelith is the 8th Veyron made). The others hold only simpler animals and no intelligent life, except planet 1. Their names and order come later. [OPEN]
+- At least **eight planets** (Caelith is the 8th Veyron made). Planets 2 to 7 are Veyron's **test worlds**: lifeless wastelands with nothing much of interest, like most of the planets in our own solar system. Only three of Veyron's worlds actually worked: **the first one (the insectoid world), Caelith, and Caelith's moon Verdai**. Among them are a **gas giant orbiting beyond Caelith** and a **couple of dead planets** where Veyron's experiments failed. (The order Veyron made the planets in is not the same as their order out from Vey.) Their names and order come later. [OPEN]
 - **Planet 1 (the insectoid world):** the planet closest to Vey. Small, very hot, Mercury-like. It **has life**: intelligent, though less than humans, "almost a race of insects", adapted to heat.
 - Complex life exists only on planet 1 and on Caelith and its moon Verdai.
 
