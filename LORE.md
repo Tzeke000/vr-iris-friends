@@ -479,7 +479,8 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 ## Nibiru (the trap world)
 
-- A **habitable planet** (not a moon) beyond Pluto, on a long orbit of **10,500 Earth years**. It comes no closer to the Sun than the dwarf planet **Sedna** does — far beyond Neptune; it never enters the inner solar system.
+- A small **habitable world about the size of Earth's Moon**, but not a moon: it orbits the Sun on its own, beyond Pluto, on a long orbit of **10,500 Earth years**. It comes no closer to the Sun than the dwarf planet **Sedna** does — far beyond Neptune; it never enters the inner solar system.
+- **Low gravity:** at Moon size, its surface gravity is only about **one-sixth of Earth's**. A world that small couldn't hold a breathable atmosphere on its own; the climate engine holds it in along with the heat.
 - **Naturally frozen.** That far out the Sun is only a bright star. A **hot core** keeps some life alive near vents and under the ice, and a separate **Hunter-built climate engine** makes the surface habitable for the warden colony. Without it Nibiru freezes back to its natural state.
 - **Why it matters:** Nibiru is not the Hunters' homeworld (that is Test One). It is a **warden outpost**, made liveable on purpose because the barrier needs generations of wardens close by. For heat-adapted Crepundians it is a freezing exile, and the climate engine is their lifeline.
 - **A soft weak point:** the trap machine is hard to reach, but the climate engine is not. Stop it and the colony freezes and the chanting stops — at the cost of killing mostly civilians and children, not just wardens.
