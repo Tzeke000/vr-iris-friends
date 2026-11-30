@@ -124,7 +124,9 @@ Language **is** vibration-use, so it is tied to the power ladder: the better the
 - **Ordinary loud vibration barely registers.** Aregones have no ears to overload, and they live in frequency, so they're used to loud vibration over long distances. A blasting EDM festival is at most a little tickle. Only something enormous, like a gigantic, overwhelmingly loud being, could actually swamp them.
 - **Vibration dampeners:** someone eventually learns to make materials that vibration doesn't pass through, which can hide things from an Aregone's senses.
 - **Hunter techniques** can blind or interfere with them too.
-- How far their senses reach is not set. [OPEN]
+- **Range is trained, like hearing.** Every Aregone has an innate sensing range that varies from one to another, and like a human training their ear, they can grow it over time, far more than a human could.
+- **Untrained**, an Aregone easily senses vibration across something the size of a large church.
+- **Trained**, it can reach **from one planet to another**, and the very best come close to sensing across a **whole solar system**.
 
 ## Reproduction: an Aregone child is built
 
@@ -785,7 +787,6 @@ All three are smaller than Caelith: large, medium and small.
 Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The universe and the Aregones**
-- Core senses: how far they reach.
 - More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
 - When the free Aregones learn of the trap, and when and how rescue attempts happen.
