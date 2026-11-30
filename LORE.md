@@ -422,7 +422,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - The trap (1) **keeps astral projection inside the solar system**: an Aregone projecting here is cut off from their true body/core and can't return; and (2) **makes Aregones forget**, "kinda like being drugged".
 - The Hunters also actively tried to erase their memories.
 - **Any Aregone entering the solar system meets the same fate.** The trap persists.
-- **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are. When they learn of it, and when and how the rescue attempts happen, is not set. [OPEN]
+- **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are.
+- **They find out within a couple of years of the trap being built.** Some of the trapped Aregones had partners outside the solar system. When their partners vanished, those left behind went searching, and their search uncovered the trap.
+- When and how the rescue attempts happen is not set. [OPEN]
 - The machine **predates the dinosaurs**.
 - The original builders are **long dead**. Generation after generation of Hunter **wardens** inherited the job of maintaining it (see *Nibiru*).
 
@@ -789,7 +791,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 **The universe and the Aregones**
 - More named blends; where wind, lightning and web sit on the Wheel; which recipes each people uses.
 - Does any Returner or Destroyer ever succeed, even partly?
-- When the free Aregones learn of the trap, and when and how rescue attempts happen.
+- When and how rescue attempts on the trap happen.
 
 **The Hunters, the war and the trap**
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
