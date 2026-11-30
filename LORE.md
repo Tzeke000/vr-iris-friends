@@ -508,7 +508,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 ### The Warden Archive
 
-- The Hunters' recordings (videos, pictures, statues, texts, drawings, paintings) cover the wardens' home. History, the war and the betrayal, is **shown** to each generation with photographic precision.
+- The Hunters' recordings (videos, pictures, statues, texts, drawings, paintings) cover the wardens' home. History, the war and the betrayal, is **shown** to each generation with photographic precision. Children on Nibiru get **lots of history teaching**, and it is essentially taught to make them **hate the Aregones**.
 
 ## Earth
 
