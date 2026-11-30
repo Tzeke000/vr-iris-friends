@@ -424,7 +424,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Any Aregone entering the solar system meets the same fate.** The trap persists.
 - **The free Aregones do learn of the trap**, and rescues are attempted. Whether they know depends on where in the timeline you are.
 - **They find out within a couple of years of the trap being built.** Some of the trapped Aregones had partners outside the solar system. When their partners vanished, those left behind went searching, and their search uncovered the trap.
-- **Rescue attempts go on for ages without success.** Eventually someone does get into the trap, but only **far in humanity's future**. Who, and how, is not set. [OPEN]
+- **There are plenty of rescue attempts**, going on for ages without success. Eventually someone does get into the trap, but only **far in humanity's future**. Who, and how, is not set. [OPEN]
 - The machine **predates the dinosaurs**.
 - The original builders are **long dead**. Generation after generation of Hunter **wardens** inherited the job of maintaining it (see *Nibiru*).
 
