@@ -530,7 +530,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - He takes great interest in big events like **wars** but tries to stay out of them. He lets his creations work things out for themselves, hoping they **listen to his stories**, the teachings he left.
 - Captured by a group of Hunters, he escapes alone and tells his people; then he goes out to destroy the Hunters or keep them away from Caelith.
 - He will **probably** be one of the trapped later.
-- Do old Caelithians remember the iron-fist Veyron, and do they trust the gentle one? [OPEN]
+- **Caelithians trust him.** By the LUMEN era and when the Hunters arrive, they **worship him as a great god**. The iron-fisted early Veyron survives only in history and old stories.
 
 ## Caelith (Lumen's planet)
 
@@ -801,7 +801,6 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **The Vey System and Caelith**
 - Names and order of the other Vey planets, including the insectoid world.
-- How old Caelithians remember the early, iron-fist Veyron.
 - Skyrite's numbers.
 - Coin-metal names, and the one weapon exception.
 - Which countries and peoples have which elements.
