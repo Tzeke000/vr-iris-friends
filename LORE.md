@@ -395,6 +395,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 18,376:** a major war between **most (not all)** of Caelith's countries. Lasted **3 years**.
 - **CY 19,036:** the **first all-Caelith war**, where almost every country picked a side (their first world war). Lasted **2 years**.
 - **The space age begins during that war (about CY 19,036–19,038):** one or two **neutral countries** that wanted no part of it start building spacecraft, hoping to escape to another world. With three moons close by, Caelith explores the dead moons **Ash and Cinder first**. **Verdai is explored last**, and it has **people**, with a different language and an entirely different culture: first contact.
+- **CY 19,146: first contact with the Verdai**, about 110 years after the space age began.
 - **CY 19,279:** the **first Caelith–Verdai war**, a space war after first contact. Lasted **6 years**.
 - **CY 19,623:** the **second Caelith–Verdai war**. Lasted **4 years**.
 - **After the second Caelith–Verdai war:** the **Verdai exchange year** is created to keep the peace (see *Ages, life and school*). Its exact launch year is not set. [OPEN]
@@ -802,7 +803,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - Coin-metal names, and the one weapon exception.
 - Which countries and peoples have which elements.
 - Driving and drinking ages; Caelith's drugs.
-- The date of first contact with Verdai; more wars; the Hunters' arrival, Veyron's capture and his escape.
+- More wars; the Hunters' arrival, Veyron's capture and his escape.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
