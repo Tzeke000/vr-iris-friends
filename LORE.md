@@ -763,7 +763,7 @@ All three are smaller than Caelith: large, medium and small.
 ## Later games
 
 - The current game is the **Lumen sandbox** (from CY 21,173).
-- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story runs from a little before the Hunters arrive to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The protagonist's gender is chosen by the player.
+- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story starts **two to three years before the Hunters arrive** (about CY 22,510–22,511) and runs to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The main character is **a Caelithian**, and their gender is chosen by the player.
 
 ## Story seeds
 
