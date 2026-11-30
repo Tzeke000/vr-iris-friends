@@ -725,7 +725,7 @@ All three are smaller than Caelith: large, medium and small.
 
 - A **separate weapons corporation** makes a broader range of **heavy military weapons**, including its own lasers. Some overlap with Aurelion's lasers is fine.
 - **It is part of the government.** Aurelion was never really meant to make weapons; it was meant to make tech. So **House Voss paid for people to build military tech** for them, and that became this corporation.
-- **Not rivals:** Aurelion and the government weapons maker are more like **partners from a distance**.
+- **Not rivals:** Aurelion and the government weapons maker are more like **partners from a distance**, the way two big defence contractors on Earth (such as Boeing and Lockheed Martin) compete for some contracts and team up on others.
 - Its name is not set. [OPEN]
 
 ### The Aurelion tower
