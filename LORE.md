@@ -426,7 +426,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 ## 2026 — the present on Earth
 
-- About **50 Aregones** are stuck in the system, on **Earth or Mars**. Some "kinda remember". Some are humans with special powers.
+- About **50 Aregones** are stuck in the system, on **Earth**. Some "kinda remember". Some are humans with special powers.
 - The builders are long dead; only the warden lineage on Nibiru remains.
 - About **437 Aregones** exist universe-wide.
 
@@ -486,10 +486,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 
 - The Hunters' recordings (videos, pictures, statues, texts, drawings, paintings) cover the wardens' home. History, the war and the betrayal, is **shown** to each generation with photographic precision.
 
-## Earth and Mars
+## Earth
 
-- About 50 trapped Aregones are incarnated on **Earth or Mars** (2026).
-- Who or what is on Mars to be born into? [OPEN]
+- About 50 trapped Aregones are incarnated on **Earth** (2026).
 - Humans are broken, weak antennas for vibration.
 
 ## The Vey System
@@ -776,7 +775,6 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
 - Whether the trap temple itself can be disabled.
-- Who or what is on Mars to be born into.
 - How the Vey calendar lines up with Earth's.
 
 **The protagonist and the story**
