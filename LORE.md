@@ -406,7 +406,8 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 21,184:** Lord Abel retires, aged 196, after 11 more years of rule.
 - **CY 21,189:** Abel dies, aged 201, five years into his retirement.
 - **CY 22,513** (1,340 years after the LUMEN era): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships.
-- **After the Hunters arrive** (date not set [OPEN]): a **group of Hunters**, someone cunning among them, goes behind Veyron's back and **captures Veyron** for a while. He **escapes by himself**, without Caelith or Verdai ever knowing. Afterwards he **tells his people**, and Caelithians come to **hate any Hunter** who shows their face on Caelith.
+- **A long first stay:** the Hunters spend a good while in the Vey System before anything turns. Caelithians and Verdais are both fascinated by an entirely different species; each had half-believed they might be the only people in the universe.
+- **Much later** (exact date not set [OPEN]): a **group of Hunters**, someone cunning among them, goes behind Veyron's back and **captures Veyron** for a while. He **escapes by himself**, without Caelith or Verdai ever knowing. Afterwards he **tells his people**, and Caelithians come to **hate any Hunter** who shows their face on Caelith.
 - Then **Caelith and Verdai unite** against the Hunters, and **Veyron goes out to try to destroy the Hunters**, or at least keep them away from Caelith.
 - Later still, Veyron will **probably** be one of the Aregones trapped in Earth's solar system.
 - The Lumen/Caelith story is set **before humans exist**, and Veyron is **not trapped yet**.
