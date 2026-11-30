@@ -472,7 +472,9 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **How the temple and the chanting work together:** the temple is a **battery** for the trap. It constantly feeds its stored vibration into the barrier, so it has to be **recharged**. The wardens recharge it by mixing their channels in chant to make one specific vibration and pouring it into the temple.
 - **The runes magnify the chanters**, roughly **doubling** the energy each warden gives the temple.
 - **The temple is hidden by magic**, so finding it is hard but not impossible (the protagonist did find it, and was caught).
-- Whether it can be disabled, and whether the trap would fail at once or slowly drain like a battery, is not set. [OPEN]
+- **If the temple stopped being recharged, the trap would slowly drain**, like a battery running out, not fail at once.
+- **Deaths are what drain it.** Every time a trapped Aregone's vessel dies, forcing that Aregone into a new incarnation uses up some of the battery. The more of them die, the faster it drains.
+- Whether the temple itself can be disabled is not set. [OPEN]
 
 ### The wardens and the colony
 
@@ -773,7 +775,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - More about Test One; the other Crepundian sub-species; their culture before and after the genocide.
 - The exact method of Deicida's final kill of the Great Tester's core and echo.
 - Exact dates of the war's phases, and where the cold wars fall.
-- Whether the trap temple can be disabled, and whether the trap would fail at once or slowly drain.
+- Whether the trap temple itself can be disabled.
 - Who or what is on Mars to be born into.
 - How the Vey calendar lines up with Earth's.
 
