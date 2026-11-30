@@ -541,7 +541,20 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **Caelith**, said "KAY-lith". Made by Veyron.
 - An **Earth-like planet with three moons**: two uninhabitable, one habitable.
 - **Size and gravity:** **1.8× Earth's radius** (about 11,470 km), with a **lighter core** and lighter surface material, so gravity is about **Earth's** (mean density about 3.06 g/cm³, about 1 g).
-- **Continents:** Caelith has about **3.2× Earth's surface area**, about **28% of it land** (Earth: 29%), split into **11 continents** of roughly 20–75 million km² each (Asia is about 44). The chosen shapes are map layout #92139 at 28% land. Their names are not set. [OPEN]
+- **Continents:** Caelith has about **3.2× Earth's surface area**, about **28% of it land** (Earth: 29%), split into **11 continents** of roughly 20–75 million km² each (Asia is about 44). The chosen shapes are map layout #92139 at 28% land.
+- **The eleven continents** (numbered as on the map, north-west to south-east):
+  1. **Morvane** (~33M km²), in the north-west
+  2. **Sylvara** (~33M km²), near the equator
+  3. **Aurenne** (~74M km²), the largest continent
+  4. **Celestra** (~58M km²), in the north
+  5. **Pyrrhea** (~43M km²), warm and fiery: home of **Solvane** and the city of **Lumen**
+  6. **Ostrelle** (~31M km²), in the north
+  7. **Veyhold** (~56M km²)
+  8. **Thalessa** (~27M km²), an equatorial land of seas and coasts
+  9. **Tempria** (~34M km²), stormy, in the south
+  10. **Duskaria** (~20M km²), the smallest, in the south
+  11. **Calvoren** (~52M km²), the cold polar continent in the far south
+- Which of the 238 countries sit on which continent, beyond Solvane on Pyrrhea, is not set. [OPEN]
 - **Countries:** **238 countries** across those continents. Their names, and which sit on which continent, are not set. [OPEN]
 - **A hot core:** Caelith's core is so hot it barely needs its sun. Its warmth comes from inside.
 - **Water** is exactly the same as Earth's.
@@ -590,7 +603,7 @@ All three are smaller than Caelith: large, medium and small.
 
 ## Solvane (Lumen's country)
 
-- **Solvane** is a **mostly fire-powered** nation.
+- **Solvane** is a **mostly fire-powered** nation on the continent of **Pyrrhea**.
 - How Solvane as a whole is governed, beyond Lumen, is not set. [OPEN]
 - **Money:** the official currency is the **Sol** (plural Sols). In everyday talk most people say **creds**.
   - Sols are mostly **metal pieces**, no paper money; **different metals are different denominations**, like Earth's gold and silver.
