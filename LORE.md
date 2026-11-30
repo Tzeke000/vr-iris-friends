@@ -763,7 +763,18 @@ All three are smaller than Caelith: large, medium and small.
 - **Resonance Noodles:** a restaurant with an "open late" sign and an "EAT HERE" hologram. Its holograms came from Aurelion's Light & Holography division.
 - **Music and DJs:** hologram billboards advertise music and DJ sets around the city (who is DJing, and when), and Spleef. There is a DJ stage on the Aurelion roof.
 - **Roads:** a different planet means similar but different rules. The road surface is **black but not asphalt**; road markings are **white and yellow**, like Earth's. Lumen will have **traffic lights**, but what they look like and how they behave is not set yet. [OPEN]
-- **Sky traffic:** flying cars use **altitude layers set by direction of travel**, as they already do in the game. The details of corridors and approach and departure paths are still to be written. [OPEN]
+- **Sky traffic — the Lumen Sky Code** (how the flying cars already fly in the game):
+  1. **Your heading picks your height.** Over every street, each direction owns its own altitude band, 10 m apart: **north lowest, then east, south, and west on top** (the street tier sits roughly 130–160 m up). Cars going opposite ways on the same street are 20 m apart, so they never meet.
+  2. **Fly the streets.** Cars follow the street lines (the sky interstates over the big avenues, plus the plain streets), not straight lines over the blocks. A short low "driveway" hop links a pad to its street.
+  3. **Roof floor.** Over anyone else's roof a car keeps at least **60 m** of clearance.
+  4. **Height changes only in columns.** A car climbs or sinks only straight up or down: over its own pad, inside a turn column at a junction (stop, change to the new heading's band, go), or in a lift shaft. Nobody climbs over a street.
+  5. **No spirals.** At most one 90° turn per trip.
+  6. **Right of way is the schedule.** Pads are booked at least 6 s apart, so cars never contest one.
+  7. **Speed limits by tier:** street tier **11.2 m/s (25 mph)**; express tiers at about **400 m, 600 m and 800 m** (the same four heading bands repeated) at 17.9 / 24.6 / 35.8 m/s. Columns and driveway hops 6 m/s; lift shafts 12 m/s. Local trips use the street tier, through traffic the express tiers, and a car only changes tier in a column or shaft.
+  8. **Lift shafts** at high pads (Aurelion's) are one-way: one shaft up for arrivals, one down for departures.
+  9. **The Code band** — 30 m above the top band — is reserved for **police and fire on a call**, at up to **100 mph**.
+  10. **Skywalks:** cars keep **10 m** from every skywalk, so people on them don't get scared; a band that can't keep that is closed on that street.
+  Corridor names, the approach and departure paths in full detail, and how the LPD tickets offenders are still to be written. [OPEN]
 
 ## The builders in the lore
 
