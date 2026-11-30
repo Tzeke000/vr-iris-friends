@@ -721,12 +721,11 @@ All three are smaller than Caelith: large, medium and small.
 - The game's laser pistol is **Aurelion's very first prototype** light gun. A **mass-production** model runs on the same cells, and the prototype and the production model are shown side by side.
 - It sounds like a loud, chirping bird.
 
-### The separate weapons corporation
+### Castellan Arms (the government weapons maker)
 
-- A **separate weapons corporation** makes a broader range of **heavy military weapons**, including its own lasers. Some overlap with Aurelion's lasers is fine.
+- **Castellan Arms** (a *castellan* is the keeper of a castle: a guardian) makes a broader range of **heavy military weapons**, including its own lasers. Some overlap with Aurelion's lasers is fine.
 - **It is part of the government.** Aurelion was never really meant to make weapons; it was meant to make tech. So **House Voss paid for people to build military tech** for them, and that became this corporation.
 - **Not rivals:** Aurelion and the government weapons maker are more like **partners from a distance**, the way two big defence contractors on Earth (such as Boeing and Lockheed Martin) compete for some contracts and team up on others.
-- Its name is not set. [OPEN]
 
 ### The Aurelion tower
 
@@ -839,7 +838,6 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
-- The government weapons corporation's name.
 - Whether the Lumen Police enforce the airspace.
 - Caelith's road rules and sky-traffic rules.
 - How Wren and Iris meet.
