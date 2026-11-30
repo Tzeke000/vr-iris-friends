@@ -656,7 +656,7 @@ All three are smaller than Caelith: large, medium and small.
 
 - Lumen has **flying rules**: a **flying licence**, and flight only at certain **altitudes**, in bands like the flying-car lanes.
 - A police **air unit** exists: officers allowed to fly with fire powers.
-- Whether the Lumen Police enforce the airspace and flying licences is not set. [OPEN]
+- **The LPD Air Unit handles everything in the air:** it enforces the airspace, flying licences, altitude bands and flying-car lanes, for **both vehicles and people** flying with their own powers.
 
 ## House Voss (Lumen's rulers)
 
@@ -838,6 +838,5 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
-- Whether the Lumen Police enforce the airspace.
 - Caelith's road rules and sky-traffic rules.
 - How Wren and Iris meet.
