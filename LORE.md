@@ -405,7 +405,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five rulers on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
 - **CY 21,184:** Lord Abel retires, aged 196, after 11 more years of rule.
 - **CY 21,189:** Abel dies, aged 201, five years into his retirement.
-- **About CY 22,500** (about 1,500 years after the present): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships. Exact year not set. [OPEN]
+- **CY 22,513** (1,340 years after the LUMEN era): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships.
 - **After the Hunters arrive** (date not set [OPEN]): a **group of Hunters**, someone cunning among them, goes behind Veyron's back and **captures Veyron** for a while. He **escapes by himself**, without Caelith or Verdai ever knowing. Afterwards he **tells his people**, and Caelithians come to **hate any Hunter** who shows their face on Caelith.
 - Then **Caelith and Verdai unite** against the Hunters, and **Veyron goes out to try to destroy the Hunters**, or at least keep them away from Caelith.
 - Later still, Veyron will **probably** be one of the Aregones trapped in Earth's solar system.
@@ -803,7 +803,7 @@ Grouped by topic. These are waiting on answers; nothing here is canon yet.
 - Coin-metal names, and the one weapon exception.
 - Which countries and peoples have which elements.
 - Driving and drinking ages; Caelith's drugs.
-- More wars; the Hunters' arrival, Veyron's capture and his escape.
+- More wars; the dates of Veyron's capture and his escape.
 
 **LUMEN**
 - House Voss rulers between John and Abel, and Abel's successor; how Solvane is governed.
