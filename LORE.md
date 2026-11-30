@@ -457,7 +457,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 ## The protagonist is caught (tens of thousands of years after 2026)
 
 - After plenty of failed rescue attempts, **tens of thousands of years** after 2026 the **protagonist**, starting from outside the solar system, finds the machine on Nibiru and **gets into the trap**, and is caught by the Hunters. They are now stuck in the solar system.
-- By then **humanity has spread through the solar system**.
+- By then **humanity has spread through the solar system**, but it is **stuck there too**. Every attempt to leave fails because their machinery stops working, and humans can't figure out why.
 
 ## The story opens (the protagonist's era)
 
@@ -486,7 +486,7 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **The trap** has two parts:
   - **The machine:** mechanical and magical, built before Earth's dinosaurs, and **degrading** in the modern eras.
   - **The barrier:** selected wardens with their **Creation and Life channels** open sustain a **dome or bubble around the whole solar system** through coordinated chanting and group energy work. **Creation** forms the enclosure. **Life** dims the captives' vitality and their hold on who they are, which keeps their memories suppressed and the reincarnation loop turning.
-- Aregones can **enter**, but their vibrations **cannot pass back out**. (What else can or can't cross, such as ships, light or matter, is not defined.) [OPEN]
+- Aregones can **enter**, but their vibrations **cannot pass back out**. **Human machinery can't get out either:** when humans try to leave the solar system, their ships and machines stop working at the barrier. (What else can or can't cross, such as light or other matter, is not defined.) [OPEN]
 - Its effects: captive projections can't return to their true cores; a dead vessel leads to another incarnation inside the system; memory suppression wears away their sense of self. The barrier does not mean their distant cores have been destroyed.
 - **What the machine is:** a **gigantic temple**. Inside stands a **monolith**, surrounded by pictures of the wars and statues, and almost every surface is covered in **runes** that boost the wardens' vibration.
 - It is **ancient rune-magic machinery**, not modern machinery: mechanisms driven by carved vibration patterns.
