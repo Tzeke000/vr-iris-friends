@@ -407,7 +407,8 @@ Years below are **Vey years** (Year 0 = Veyron makes the star Vey) until Caelith
 - **CY 21,173 — the sandbox present (LUMEN):** House Voss still rules Lumen, about five rulers on. **Lord Abel Voss**, aged **185**, is Lord of Lumen. Selene Arkwright is Aurelion's president. Caelith is at peace with Verdai. Veyron is free. This is well before the Hunters arrive.
 - **CY 21,184:** Lord Abel retires, aged 196, after 11 more years of rule.
 - **CY 21,189:** Abel dies, aged 201, five years into his retirement.
-- **CY 22,513** (1,340 years after the LUMEN era): **the Hunters arrive** at the Vey System, first with a **massive space dreadnought** and other ships.
+- **About CY 22,509:** the Vey story game begins; Doran arrives in Lumen.
+- **CY 22,513** (1,340 years after the LUMEN era): **the Hunters arrive** at the Vey System. After about four months of scout ships, a **mothership** about a quarter the size of Caelith's smallest moon jumps in above Caelith, and a **prototype Nibiru** drops a veil over the whole system (see *The Vey story game*).
 - **A long first stay:** the Hunters spend a good while in the Vey System before anything turns. Caelithians and Verdais are both fascinated by an entirely different species; each had half-believed they might be the only people in the universe.
 - **Hunting in secret:** the Hunters **already know an Aregone is there**. They keep quiet and low, and work behind the scenes to find Veyron.
 - **Much later** (exact date not set [OPEN]): a **group of Hunters**, someone cunning among them, goes behind Veyron's back and **captures Veyron** for a while. He **escapes by himself**, without Caelith or Verdai ever knowing. Afterwards he **tells his people**, and Caelithians come to **hate any Hunter** who shows their face on Caelith.
@@ -806,7 +807,65 @@ All three are smaller than Caelith: large, medium and small.
 ## Later games
 
 - The current game is the **Lumen sandbox** (from CY 21,173).
-- A later **story game, set at Vey**: the Hunters reach Caelith, and the main villain is Deicida, the Hunter who killed the first Aregone. The story starts **two to three years before the Hunters arrive** (about CY 22,510–22,511) and runs to **Veyron's first death** — Deicida can't fully kill him; the main character slows Deicida down long enough for Veyron's echo to flee. The main character is **a Caelithian**, a separate character from the overall Aregone protagonist, and their gender is chosen by the player.
+- A later **story game, set at Vey**: one **linear story** that is **canon** to the wider universe, the first of a planned **series**. It starts about **four years before the Hunters arrive** (about CY 22,509) and runs to **Veyron's first death**. The main villain is Deicida. Full outline below.
+
+## The Vey story game
+
+### The hero: Doran
+
+- **Doran**, a Caelithian **fire user**, aged **32** when the game opens (about 36 when the Hunters arrive). A separate character from the overall Aregone protagonist.
+- An **underdog**: an ordinary member of the public who is bad at almost everything at first. He has **no hidden second channel**; his edge is **stubbornness**. Over the game his fire grows until it is stronger than almost anyone's.
+- From a **small town on Pyrrhea**, about **half a day's drive** from Lumen. His **dad**, an ordinary man who still lives there, is the one person who believes in him early on.
+- Before the game he travelled, **picked up several languages**, and **lived on Verdai for two or three years**. This is mentioned early and pays off at first contact.
+- The player's gender choice for the main character (see *The protagonist*) may need revisiting now that Doran is written as "he". [OPEN]
+
+### Part 1: the rise (about four years before the Hunters)
+
+1. **Arrival:** the game opens in the back of a **flying taxi** on a sky lane. Small talk with the driver introduces Doran and a little lore, then the view opens through the windscreen onto **the whole of Lumen**. He is dropped at a busy public stop, like a transit station, and goes to the **small apartment** he bought with years of savings.
+2. **Restaurant work:** for the first few missions he works at a **restaurant run by a friend of his dad's**, earning rent.
+3. **The academy:** he applies to the **LPD Air Unit**. Training lasts **one year** and doubles as the game's tutorials: **martial arts** (melee combat), **fire training** (the fire combat system), **flying**, and **both kinds of weapons**, energy-based and modern firearms. Lore drips in through classes and conversations.
+4. **Bullied:** the **whole squad** mocks him. He **nearly fails the final exam** but passes.
+5. **Side missions** run through the academy year and after: everyday city life mixed with small, strange incidents that hint at what is coming.
+6. **Dull duty:** after graduating he is stuck on boring sky-lane duty, but keeps getting better.
+7. **The turning point:** he saves his **team lead, one of the squad members who bullied him**, from **Bram Kessler**, a notorious **earth user** and criminal known for killing police officers. Earth (Creation and Stillness) is close to the opposite of Doran's fire, so he has to out-think Kessler, not just out-burn him. Doran **captures Kessler** and is **promoted**. Part 1 ends.
+
+### Part 2: first contact (three years later)
+
+1. **Time skip:** Doran is now a **respected squad leader**, still working his way up.
+2. **The Space Force:** he wants something bigger and moves into Caelith's **space force** (name not set [OPEN]). As an experienced LPD officer from the Queen City he transfers **without boot camp**: paperwork, tests, **medical checks** and short **space training**.
+3. **His role:** an **enlisted pilot** in a **forward reconnaissance** unit, the unit that flies out first to anything unknown. In the space force, **rank decides which classes of ship you may fly**, so each promotion unlocks new ships. There are many ship classes, not yet listed. [OPEN]
+4. **Scout ships:** over about **four months**, small unknown ships appear on radar and **vanish at light speed** when approached. Caelith first blames the Verdai, who blame Caelith in turn; the mistake is cleared up quickly. Neither had believed faster-than-light travel was possible. One throwaway line ("was that a scout?") is all the game says about what they really are.
+5. **Arrival:** once the scouts confirm Veyron and the inhabited worlds, the Hunter **mothership** jumps straight to Caelith and parks above it. It is about **a quarter the size of Caelith's smallest moon**, with hangar bays like a Star Destroyer's (ships pass through, air does not) and few weapons.
+6. **The veil goes up:** right after, the **prototype Nibiru** jumps in and drops the **veil** over the whole Vey System, Hunters included (see *The prototype trap* below). It is invisible; only a slight dimming of the stars would show it, and **no one on Caelith or Verdai notices**. Veyron feels a faint twinge but thinks nothing of it.
+7. **The standoff:** a joint **Caelith–Verdai coalition** goes out. Both sides keep their heaviest ships far back and send smaller, lighter-armed ships forward, until at the front it is only **Doran's ship** facing a nearly **unarmed Hunter ship** carrying a gift.
+8. **The gift:** a small, completely safe device holding **a great deal of energy**. It is radiating so much that the coalition fears a bomb at first, but the ship carrying it has no way to fire anything. It is offered as energy for Caelith to use, and it **ends up powering part of Lumen**.
+9. **Talking without words:** radio makes no sense to either side, so the Hunters use maths. They send **prime numbers** on a shared frequency to show intelligence, then **simple demonstrations with obvious results**, then a picture of their ship, Doran's ship and an arrow, then a **"follow me" pulse** that speeds up as Doran's group flies the right way, and finally **coordinates about 15 miles away**: their meeting ship.
+10. **The first-contact chamber:** Doran's group flies into a hangar and is led to a **sealed, airtight room** beside it, built for this exact purpose. Everything is arranged so visitors can always see the way out and **never feel trapped**. The Hunters have plainly done this many times.
+11. **Breathing:** Hunters can walk freely in Caelith's and Verdai's air, but Caelithians and Verdais struggle in the Hunters' air, so the Hunters hand them **breathing aids**.
+12. **The delegation:** the Hunters bring **one of each sub-species**, not knowing which will look gentlest to these people. Among them is a **Hunter linguist**, a scientist and traveller who tries to learn every language he meets, typing on a **holographic clipboard** as he talks (name not set [OPEN]). Doran, reading his body language, becomes one of the first to accept the Hunters.
+13. **The cover story:** the Hunters say they are **nomads** who travel from star to star. They need nothing: the mothership grows its own food and draws **solar power**. They only ask to stay near Vey's sun, and perhaps to come down for fresh air and water.
+14. **Months in orbit:** the Hunters stay above Caelith for **several months**, learning the language and culture. Doran **splits his time between the ship and the city**. The public is finally told what the thing in the sky is, and Lumen reacts with **both excitement and panic**. Conspiracy theories run wild (they want our blood, our metals, our money, to put our sun inside their ship), and every one of them is wrong.
+15. **Landing in Lumen:** the Hunters finally come down in Lumen and are welcomed by the **ruling Lord of House Voss** (several rulers after Abel; name not set [OPEN]).
+
+### Part 3: the hunt and the ending
+
+1. **Hunting in secret:** every Hunter, child to adult, knows the real mission: **find Veyron and kill him**. Even the friendly linguist is **fully committed** and has done this many times. When Caelithians casually mention having seen the scout ships on radar, the Hunters are surprised and switch their **special-ops ships** to full stealth while they search.
+2. **Found:** they track Veyron by his **vibrations** to the **very edge of the system**, where he is quietly running his own tests. He dismisses the Hunters as ants doing whatever ants do.
+3. **Capture and escape:** a group of Hunters captures Veyron behind everyone's back; he escapes by himself and tells his people. Caelith and the Verdai turn against the Hunters (see the timeline).
+4. **Veyron's first death:** **Deicida** kills Veyron's body but cannot finish him. **Doran slows Deicida down** long enough for Veyron's **echo** to flee. The echo **tears its way out through the veil**, and **the tear stays open**.
+5. **The Hunters leave:** with Veyron gone and every local now hating them, they simply go. Caelith and the Verdai were never strong enough to really hurt them; there is just nothing left to fight for.
+6. **Doran's ending:** hailed as a **hero** in public, while privately **wondering what he helped set free**.
+
+### The prototype trap
+
+- **Veyron is the first test of the Hunters' trap.** The veil over the Vey System is a **prototype** of the trap they build around Earth's solar system **over a billion years later**.
+- The **prototype Nibiru** is a Hunter-built machine, not a planet: it orbits far out around the system, as Nibiru later does around Earth's.
+- The veil has **controlled entry points** that the Hunters open and close so their own ships can come and go.
+- It **fails**: Veyron's echo tears through it and escapes. That failure teaches the Hunters to build the real trap far stronger, with **generations of chanting wardens** and the **temple battery** on Nibiru.
+
+### Built for replay
+
+- The game plants hints that only make sense once later games reveal the Hunters' purpose: the practised first-contact room, the friendly linguist who knows exactly why they are there, the stealthy search, the stars dimming.
 
 ## Story seeds
 
